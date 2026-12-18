@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **40 classified repositories** across 8 GitHub topic groups · **32 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **45 classified repositories** across 8 GitHub topic groups · **41 live GitHub Pages apps**
 
 ---
 
@@ -42,7 +42,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 
 ## Five Systems-Thinking Pillars (All 40 Classified Repositories)
 
-### 1. Water, Climate, Geospatial & Heritage Audits (9 repos)
+### 1. Water, Climate, Geospatial & Heritage Audits (11 repos)
 *Topics: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits)*
 
 | Repository | Live | Scope | Summary |
@@ -56,8 +56,10 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`ans`](https://github.com/sanh2o/ans) | [Pages](https://sanh2o.github.io/ans/) | India | Reproducible open-data audits of Indian heritage & lore (Nautapa, Konark wheels, Surya Tilak, Thanjavur shadow, lapwings). |
 | [`panchang-audit`](https://github.com/sanh2o/panchang-audit) | [Pages](https://sanh2o.github.io/panchang-audit/) | India | Empirical audit of Indian almanacs and horoscopes (L0–L7): 64-claim ledger, preprint, and interactive sky explorer. |
 | [`samrat-yantra-audit`](https://github.com/sanh2o/samrat-yantra-audit) | [Pages](https://sanh2o.github.io/samrat-yantra-audit/) | India | Penumbra and NASA/JPL DE441 audit of Jaipur's Brihat Samrat Yantra *"two-second precision"* claims (+ Bhangarh note). |
+| [`ellora-kailasa-quarry-audit`](https://github.com/sanh2o/ellora-kailasa-quarry-audit) | [Pages](https://sanh2o.github.io/ellora-kailasa-quarry-audit/) | India | Did artisans carve 400,000 tonnes of basalt at Ellora's Kailasa Temple in 18 years? Pit-volume geometry, chisel removal rates, active-face shoulder-room limits, and spoil haulage compared across four rock-cut monuments. |
+| [`magnetic-hill-ladakh-dem`](https://github.com/sanh2o/magnetic-hill-ladakh-dem) | [Pages](https://sanh2o.github.io/magnetic-hill-ladakh-dem/) | India, Global | Ladakh's Magnetic Hill and four global gravity hills tested against Copernicus DEM elevation profiles, horizon sightlines, neutral-gear rolling physics, and the magnetic field that uphill rolling would actually require. |
 
-### 2. Mobility, Transit & Electric Grids (11 repos)
+### 2. Mobility, Transit & Electric Grids (14 repos)
 *Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
 
 | Repository | Live | Scope | Summary |
@@ -73,6 +75,9 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`grid-atlas`](https://github.com/sanh2o/grid-atlas) | [Pages](https://sanh2o.github.io/grid-atlas/) | Japan | Satellite-to-socket East Japan 50 Hz island grid observatory (500 kV HVDC to 3 kW cooktop, blackout & black-start labs). |
 | [`canada-grid-sim`](https://github.com/sanh2o/canada-grid-sim) | [Pages](https://sanh2o.github.io/canada-grid-sim/) | Canada | Pan-Canada electric grid observatory across all 13 provinces & territories with 71-bus DC power flow and stress tests. |
 | [`manufacturing-energy-atlas`](https://github.com/sanh2o/manufacturing-energy-atlas) | [Pages](https://sanh2o.github.io/manufacturing-energy-atlas/) | Global | Interactive visualization of solar PV embodied manufacturing energy from quartz sand to installed panels. |
+| [`ropeway-corridors-india`](https://github.com/sanh2o/ropeway-corridors-india) | [Pages](https://sanh2o.github.io/ropeway-corridors-india/) | India | Six Indian climbs (Shimla, Matheran, Sinhagad, Mussoorie, Varanasi, Kedarnath): Copernicus DEM elevation profiles, OSRM switchback detours, ERA5 wind downtime, MDG vs. 3S ropeways, break-even fare, and demand curves. |
+| [`balcony-solar-payback-global`](https://github.com/sanh2o/balcony-solar-payback-global) | [Pages](https://sanh2o.github.io/balcony-solar-payback-global/) | Global, India, Japan, Canada, USA | Berlin, Mumbai, Pune, Tokyo, Toronto, and New York: monthly solar irradiance, railing tilt and azimuth, opposite-building canyon shade, apartment base-load self-consumption, optional plug-in battery, and payback. |
+| [`suv-mass-lethality-physics`](https://github.com/sanh2o/suv-mass-lethality-physics) | [Pages](https://sanh2o.github.io/suv-mass-lethality-physics/) | Global, USA | US FARS/CRSS and UK STATS19 empirical body-type lethality paired with pedestrian impact logits, two-vehicle momentum transfer, the AASHO fourth-power pothole law, stopping distance, and EV battery weight penalty. |
 
 ### 3. Civic Institutions, Standards, Housing & Economy (7 repos)
 *Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
