@@ -1,0 +1,137 @@
+# sanh2o
+
+Independent open-data systems research, browser simulators, and empirical audits across **water, infrastructure, law, engineering standards, energy grids, medicine, and public economics**.
+
+Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
+
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **40 classified repositories** across 8 GitHub topic groups · **32 live GitHub Pages apps**
+
+---
+
+## Start Here — Flagship Live Demos
+
+| Project | What You Can Try in Your Browser | Region | Links |
+|---|---|---|---|
+| **IndiaGeoHarness** | Explore Pan-India Copernicus DEM elevation, OpenStreetMap infrastructure spines, IMD climate, pumping counterfactuals, plus v2 Civic Layers (official catchment & *"IS NOT IN"* resolver, Maharashtra NH tender pilot, and corridor video catalog) | India | [Live Demo](https://sanh2o.github.io/india-geo-harness/) · [Repo](https://github.com/sanh2o/india-geo-harness) |
+| **MargaGrid** | Playable 3-city (NYC, London, Singapore) 90% AV & long-life EV simulator backed by continental OSM road/multimodal spines and actuarial crash ledgers | Global (US, UK, SG, CA, IN) | [Live Demo](https://sanh2o.github.io/margagrid/) · [Repo](https://github.com/sanh2o/margagrid) |
+| **GlobalFloodBench** | Compare five historical watershed floods, inspect negative model results, and test a catchment with OSM and transparent evidence ratings | Global (IN, US, CA) | [Live Demo](https://sanh2o.github.io/global-flood-bench/) · [Repo](https://github.com/sanh2o/global-flood-bench) |
+| **ExecutableStandards** | *"Works in X, fails in Y"* — openly published engineering & building codes across 7 jurisdictions encoded as unit-checked Python and clause cards | Global (IN, US, UK, EU, CA, JP, SG) | [Live Site](https://sanh2o.github.io/executable-standards/) · [Repo](https://github.com/sanh2o/executable-standards) |
+| **Kar aur Kaaran** | Sourced network map of India's direct and indirect tax state (43 bodies, 80 links, 89 quoted statutory provisions) and 1961 Act deadwood register | India | [Live Demo](https://sanh2o.github.io/kar-kaaran/) · [Repo](https://github.com/sanh2o/kar-kaaran) |
+| **Setu** | Zero-LLM, span-cited bridge between India's Income-tax Act 1961 & 2025 (914 paired sections, PAN-scrubbed SC/HC rulings, and 100% browser-local Statutory Clock Explorer) | India | [Live Demo](https://sanh2o.github.io/setu/) · [Repo](https://github.com/sanh2o/setu) |
+| **OpenDrugSupplyRadar** | Official medicine shortage, recall, and quality-alert records (FDA, EMA, CDSCO, UK MHRA, Japan MHLW) matched exactly to 50 WHO essential medicines | Global (US, EU, IN, UK, JP) | [Live Site](https://sanh2o.github.io/opendrug-supply-radar/) · [Repo](https://github.com/sanh2o/opendrug-supply-radar) |
+| **RetroEngineering** | Historical engineering audit of Khadakwasla Dam's Visvesvaraya gates (*"25% or 16%?"*) with archival records, geometry checks, and working paper | India | [Live Demo](https://sanh2o.github.io/retro-engineering/) · [Repo](https://github.com/sanh2o/retro-engineering) |
+| **IndiaMonsoonWater** | 125-year (1901–2025) IMD rainfall atlas across 641 Indian districts with interactive rainwater harvesting & managed aquifer recharge modeling | India | [Live Demo](https://sanh2o.github.io/india-monsoon-water/) · [Repo](https://github.com/sanh2o/india-monsoon-water) |
+| **No Vacancy** | Animated municipality-level picture of Canada's population vs. housing stock (2006–2025) from Statistics Canada and CMHC open data | Canada | [Live Demo](https://sanh2o.github.io/canada-no-vacancy/) · [Repo](https://github.com/sanh2o/canada-no-vacancy) |
+| **Northline 2.0** | 3D Canadian warehouse & retail operations simulator (plus 5 Operations Studio industry models) for queues, checkout staffing, and inventory | Canada | [Live Demo](https://sanh2o.github.io/northline/) · [Repo](https://github.com/sanh2o/northline) |
+| **MoneyAtlas** | Follow a Canadian bakery loan from retail till to central-bank settlement, trade, FX swaps, and offshore dollars in an interactive accounting lab | Canada | [Live Demo](https://sanh2o.github.io/money-atlas/) · [Repo](https://github.com/sanh2o/money-atlas) |
+| **HydroGIS Solve** | Computable open-problem benchmark pipeline in hydrology & GIS — e.g., integer-bracketed spanning-tree energy bounds on 4×4 and 5×5 drainage grids | Global | [Repo & Benchmarks](https://github.com/sanh2o/hydrogis-solve) |
+
+---
+
+## Cross-Country Systems Breadth
+
+The portfolio tests recurring physical, institutional, and operational mechanics across **7+ jurisdictions** rather than isolated single-region demos:
+
+- **India:** National rail & suburban timetables, 26-state electric bus transition, 6 coastal hydrofoil corridors, 125-year district monsoon hydrology, Copernicus DEM + OSM spines + v2 civic catchment layers, Income-tax Act 1961 ↔ 2025 concordance & statutory clock, direct/indirect tax governance, historical water engineering, almanac/sundial archaeoastronomy, industrial value ladders, and Indian linguistics.
+- **Canada:** 13-province DC power-flow grid stress tests, 1,643-FSA postal/freight routing, 20-year municipality housing vs. population (`StatCan` / `CMHC`), adult specialist-wait observatory (`StatCan`), central-bank settlement accounting, and 3D warehouse queueing.
+- **United States:** 3-network CONUS spatial drought interpolation benchmark (`USHCN`, `NWS COOP`, `USCRN`), San Francisco / NYC / Chicago urban mobility & flood baselines, US engineering codes, and FDA drug shortage/recall feeds.
+- **United Kingdom & European Union:** Greater London & Barcelona OSM mobility networks, UK/EU engineering codes, EMA & UK MHRA drug safety/shortage records, and EU CBAM steel cost modeling.
+- **Japan & Singapore:** Satellite-to-socket East Japan 50 Hz island grid & black-start physics (`grid-atlas`), Japan MHLW supply listings, Singapore OSM autonomous-mobility & actuarial spines, and national building codes.
+
+---
+
+## Five Systems-Thinking Pillars (All 40 Classified Repositories)
+
+### 1. Water, Climate, Geospatial & Heritage Audits (9 repos)
+*Topics: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits)*
+
+| Repository | Live | Scope | Summary |
+|---|---|---|---|
+| [`india-geo-harness`](https://github.com/sanh2o/india-geo-harness) | [Pages](https://sanh2o.github.io/india-geo-harness/) | India | Non-destructive Pan-India geospatial explorer (DEM, OSM spine, IMD climate, pumping counterfactuals, plus v2 Civic Layers: catchment/"IS NOT IN" resolver, tender pilot & video corridors). |
+| [`global-flood-bench`](https://github.com/sanh2o/global-flood-bench) | [Pages](https://sanh2o.github.io/global-flood-bench/) | Global, IN, US, CA | Five historical watershed flood replays, model failure inspection, and local catchment testing with evidence ratings. |
+| [`india-monsoon-water`](https://github.com/sanh2o/india-monsoon-water) | [Pages](https://sanh2o.github.io/india-monsoon-water/) | India | 125-year (1901–2025) IMD rainfall atlas across 641 districts with rooftop RWH & aquifer recharge simulator. |
+| [`drought-interp-lab`](https://github.com/sanh2o/drought-interp-lab) | [Pages](https://sanh2o.github.io/drought-interp-lab/) | USA | 13-method spatial drought interpolation benchmark across 7 indices, 3 CONUS networks, and conformal intervals. |
+| [`retro-engineering`](https://github.com/sanh2o/retro-engineering) | [Pages](https://sanh2o.github.io/retro-engineering/) | India | Historical engineering audit of Khadakwasla Dam gates, archival accounts, reproducible geometry tests, and paper. |
+| [`hydrogis-solve`](https://github.com/sanh2o/hydrogis-solve) | Repo | Global | Reproducible hydrology & GIS open-problem benchmark pipeline (including exact 4×4 and open 5×5 OCN grid bounds). |
+| [`ans`](https://github.com/sanh2o/ans) | [Pages](https://sanh2o.github.io/ans/) | India | Reproducible open-data audits of Indian heritage & lore (Nautapa, Konark wheels, Surya Tilak, Thanjavur shadow, lapwings). |
+| [`panchang-audit`](https://github.com/sanh2o/panchang-audit) | [Pages](https://sanh2o.github.io/panchang-audit/) | India | Empirical audit of Indian almanacs and horoscopes (L0–L7): 64-claim ledger, preprint, and interactive sky explorer. |
+| [`samrat-yantra-audit`](https://github.com/sanh2o/samrat-yantra-audit) | [Pages](https://sanh2o.github.io/samrat-yantra-audit/) | India | Penumbra and NASA/JPL DE441 audit of Jaipur's Brihat Samrat Yantra *"two-second precision"* claims (+ Bhangarh note). |
+
+### 2. Mobility, Transit & Electric Grids (11 repos)
+*Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
+
+| Repository | Live | Scope | Summary |
+|---|---|---|---|
+| [`margagrid`](https://github.com/sanh2o/margagrid) | [Pages](https://sanh2o.github.io/margagrid/) | Global, US, CA, IN | Continental OSM road/multimodal spines, empirical crash/actuarial ledger, and playable 3-city AV & EV simulator. |
+| [`india-rail-sim`](https://github.com/sanh2o/india-rail-sim) | [Pages](https://sanh2o.github.io/india-rail-sim/) | India | Browser simulator of the Indian Railways network (8,986 stations, 9,999 trains, timetable & operating scenarios). |
+| [`mumbai-rail-sim`](https://github.com/sanh2o/mumbai-rail-sim) | [Pages](https://sanh2o.github.io/mumbai-rail-sim/) | India | Multi-view browser traffic-control simulator of the Mumbai Suburban Railway (6 corridors, 4 views, 6 scenarios). |
+| [`india-bus-atlas`](https://github.com/sanh2o/india-bus-atlas) | [Pages](https://sanh2o.github.io/india-bus-atlas/) | India | Pan-India 20-year electric bus transition atlas across 26 states & UTs (74 GTFS feeds, 68,066 routes, solar hubs). |
+| [`mahabus-routes`](https://github.com/sanh2o/mahabus-routes) | [Pages](https://sanh2o.github.io/mahabus-routes/) | India | Interactive map, 20-year EV transition simulator, and monograph for 3,884 Maharashtra bus routes (MSRTC + urban). |
+| [`hydrofoil-corridors-india`](https://github.com/sanh2o/hydrofoil-corridors-india) | [Pages](https://sanh2o.github.io/hydrofoil-corridors-india/) | India | Six Indian coastal/waterway electric hydrofoil corridors: door-to-door time savings, open cost model, and calculator. |
+| [`urban-av-sim`](https://github.com/sanh2o/urban-av-sim) | [Pages](https://sanh2o.github.io/urban-av-sim/) | Global (SG, ES, US) | Real OpenStreetMap urban traffic & autonomous mobility unit-economics simulator (Singapore, Barcelona, San Francisco). |
+| [`canada-logistics-sim`](https://github.com/sanh2o/canada-logistics-sim) | [Pages](https://sanh2o.github.io/canada-logistics-sim/) | Canada | Pan-Canada postal, rail, air, ferry, and last-mile delivery network simulator spanning all 13 provinces & territories. |
+| [`grid-atlas`](https://github.com/sanh2o/grid-atlas) | [Pages](https://sanh2o.github.io/grid-atlas/) | Japan | Satellite-to-socket East Japan 50 Hz island grid observatory (500 kV HVDC to 3 kW cooktop, blackout & black-start labs). |
+| [`canada-grid-sim`](https://github.com/sanh2o/canada-grid-sim) | [Pages](https://sanh2o.github.io/canada-grid-sim/) | Canada | Pan-Canada electric grid observatory across all 13 provinces & territories with 71-bus DC power flow and stress tests. |
+| [`manufacturing-energy-atlas`](https://github.com/sanh2o/manufacturing-energy-atlas) | [Pages](https://sanh2o.github.io/manufacturing-energy-atlas/) | Global | Interactive visualization of solar PV embodied manufacturing energy from quartz sand to installed panels. |
+
+### 3. Civic Institutions, Standards, Housing & Economy (7 repos)
+*Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
+
+| Repository | Live | Scope | Summary |
+|---|---|---|---|
+| [`executable-standards`](https://github.com/sanh2o/executable-standards) | [Pages](https://sanh2o.github.io/executable-standards/) | Global (7 juris.) | Openly published engineering codes encoded as `pint` unit-checked Python, clause cards, and cross-code divergence tests. |
+| [`kar-kaaran`](https://github.com/sanh2o/kar-kaaran) | [Pages](https://sanh2o.github.io/kar-kaaran/) | India | Sourced network map of India's direct & indirect tax state (43 bodies, 80 links, 89 quoted provisions) and deadwood audit. |
+| [`setu`](https://github.com/sanh2o/setu) | [Pages](https://sanh2o.github.io/setu/) | India | Zero-LLM, span-cited Income-tax Act 1961 ↔ 2025 concordance (914 sections), PAN-scrubbed SC/HC rulings, and browser-local Statutory Clock Explorer. |
+| [`canada-no-vacancy`](https://github.com/sanh2o/canada-no-vacancy) | [Pages](https://sanh2o.github.io/canada-no-vacancy/) | Canada | Municipality-level time series of Canada's population vs. housing stock (2006–2025) from StatCan and CMHC open data. |
+| [`money-atlas`](https://github.com/sanh2o/money-atlas) | [Pages](https://sanh2o.github.io/money-atlas/) | Canada | Interactive accounting lab tracing a bakery loan through commercial banking, central-bank settlement, trade, and FX. |
+| [`worldsim`](https://github.com/sanh2o/worldsim) | [Pages](https://sanh2o.github.io/worldsim/) | Global | Browser macroeconomics game (~180 IMF economies, central-bank/government/household seats, 14 historical crises). |
+| [`ris-india`](https://github.com/sanh2o/ris-india) | [Pages](https://sanh2o.github.io/ris-india/) | India | Development-stage reproducible research-integrity screening methodology and synthetic/aggregate transparency checks. |
+
+### 4. Health, Medicine & Clinical AI (5 repos)
+*Topics: [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine)*
+
+| Repository | Live | Scope | Summary |
+|---|---|---|---|
+| [`opendrug-supply-radar`](https://github.com/sanh2o/opendrug-supply-radar) | [Pages](https://sanh2o.github.io/opendrug-supply-radar/) | Global | Official shortage, recall, and quality-alert records (FDA, EMA, CDSCO, MHRA, MHLW) matched to 50 WHO essential medicines. |
+| [`hospital-sim`](https://github.com/sanh2o/hospital-sim) | [Pages](https://sanh2o.github.io/hospital-sim/) | India, Canada | Real-time browser hospital operations simulator across 5 archetypes, Role-Play Studio, and 160-case Doctor's Ladder. |
+| [`canada-healthcare-access`](https://github.com/sanh2o/canada-healthcare-access) | [Pages](https://sanh2o.github.io/canada-healthcare-access/) | Canada | Audited 2024 Statistics Canada adult specialist-wait survey explorer and pan-Canada healthcare access observatory. |
+| [`medicine-atlas`](https://github.com/sanh2o/medicine-atlas) | Repo | India, Global | Medicines observatory spanning 20 sub-dashboards (Drug Atlas, clinical trials vs. DALY burden, quality, shortages, pharma R&D). |
+| [`medscope-workbench`](https://github.com/sanh2o/medscope-workbench) | Repo | Global | Side-by-side open-weight medical AI evaluation workbench (CXR, derm, clinical text) with consensus and RadEval scoring. |
+
+### 5. Industry, Automation, Languages & Portfolio Hub (8 repos)
+*Topics: [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) · [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta)*
+
+| Repository | Live | Scope | Summary |
+|---|---|---|---|
+| [`northline`](https://github.com/sanh2o/northline) | [Pages](https://sanh2o.github.io/northline/) | Canada | 3D warehouse operations simulator (checkout staffing, inventory, labour costs) plus 5 Operations Studio industry models. |
+| [`manufacturing-atlas`](https://github.com/sanh2o/manufacturing-atlas) | [Pages](https://sanh2o.github.io/manufacturing-atlas/) | India, Global | How things are made end-to-end: raw materials, IP value ladders, cars, petrochemicals, steel (CBAM), and medicines. |
+| [`facility-atlas`](https://github.com/sanh2o/facility-atlas) | Repo | Global | Modular building-operations simulator comparing humans-only, hybrid, and robot-only workflows with marked uncertainty. |
+| [`farm-to-table-atlas`](https://github.com/sanh2o/farm-to-table-atlas) | Repo | Global | Farm-to-table supply-chain observatory and game tracing dishes and crops across an 8-stage food spine. |
+| [`robot-atlas`](https://github.com/sanh2o/robot-atlas) | Repo | Global | Physical automation & robotics capability observatory decomposing real-world workflows into atomic physics primitives. |
+| [`bharata-bhasha-atlas`](https://github.com/sanh2o/bharata-bhasha-atlas) | Repo | India | Indian-languages observatory exploring phonology, scripts, loanwords, dialects, grammar, and etymology. |
+| [`UpstreamBridge`](https://github.com/sanh2o/UpstreamBridge) | Repo | Global | Quality-gated workflow and validation CLIs for contributing clean open datasets to vetted upstream open-source catalogs. |
+| [`sanh2o.github.io`](https://github.com/sanh2o/sanh2o.github.io) | [Pages](https://sanh2o.github.io/) | Global | Public portfolio catalog, category index, and unified sitemap linking all live GitHub Pages applications. |
+
+---
+
+## Methodology & Guardrails
+
+1. **Deterministic verification first:** Engineering codes are checked with dimensional analysis (`pint` + `pytest`/`hypothesis`); statutory maps cite exact character offsets and primary texts; optimization benchmarks use exact integer arithmetic bounds.
+2. **Open provenance & honest gaps:** Every public dataset links to its official primary source, snapshot date, and license. Where official public records are missing or unmapped, tools mark the absence explicitly instead of guessing.
+3. **Zero paywall, zero login, browser-ready:** Static HTML/JS exhibits run locally in the browser with no tracking cookies, no paywalls, and no server-side user accounts.
+4. **Strict privacy & research-only posture:** Public releases publish open government/scientific records and aggregate statistics only (never personal or case-identifiable records). Simulators and code comparisons are for research and education — never engineering sign-off, medical advice, or legal counsel.
+
+---
+
+## How to Verify or Contribute
+
+Every flagship repository is designed so a reader can check a claim locally in minutes:
+
+- **Reproduce a benchmark:** In [`hydrogis-solve`](https://github.com/sanh2o/hydrogis-solve), run `python3 run.py 4` inside `catalogue/benchmarks/ocn-grid-min-energy/` to check all 100,352 spanning trees on a 4×4 drainage grid against `claim.json` — or submit a tighter lower bound for the open 5×5 case.
+- **Run unit-checked code tests:** In [`executable-standards`](https://github.com/sanh2o/executable-standards), run `pytest` to verify cross-jurisdiction building/engineering code clauses, or open a structured [Finding](https://github.com/sanh2o/executable-standards/issues/new?template=finding.yml) or [Jurisdiction](https://github.com/sanh2o/executable-standards/issues/new?template=jurisdiction.yml) issue.
+- **Check archival arithmetic:** In [`retro-engineering`](https://github.com/sanh2o/retro-engineering), run `python3 scripts/build.py --check && sha256sum --check SHA256SUMS.txt` to reproduce the Khadakwasla storage ledger and checksums.
+- **Flag errors or missing public sources:** Open a GitHub Issue on the relevant repository with an official primary-source URL, effective date, and the exact section or figure in question.
+
+---
+
+*Browse by GitHub topic: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids) · [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy) · [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine) · [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits) · [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta)*
