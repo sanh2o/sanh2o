@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **61 classified repositories** across 8 GitHub topic groups · **57 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **66 classified repositories** across 8 GitHub topic groups · **62 live GitHub Pages apps**
 
 ---
 
@@ -42,7 +42,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 
 ## Five Systems-Thinking Pillars (All 40 Classified Repositories)
 
-### 1. Water, Climate, Geospatial & Heritage Audits (13 repos)
+### 1. Water, Climate, Geospatial & Heritage Audits (15 repos)
 *Topics: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits)*
 
 | Repository | Live | Scope | Summary |
@@ -60,8 +60,10 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`magnetic-hill-ladakh-dem`](https://github.com/sanh2o/magnetic-hill-ladakh-dem) | [Pages](https://sanh2o.github.io/magnetic-hill-ladakh-dem/) | India, Global | Ladakh's Magnetic Hill and four global gravity hills tested against Copernicus DEM elevation profiles, horizon sightlines, neutral-gear rolling physics, and the magnetic field that uphill rolling would actually require. |
 | [`tunnel-vs-ghat-india`](https://github.com/sanh2o/tunnel-vs-ghat-india) | [Pages](https://sanh2o.github.io/tunnel-vs-ghat-india/) | India | Mumbai–Pune Missing Link, Tamhini, Kasara, Shiradi, Zoji La, and Atal Tunnel: DEM climb physics, diesel/brake cost, landslide closures, ventilation, and payback traffic. |
 | [`desal-vs-tanker-vs-rwh-india`](https://github.com/sanh2o/desal-vs-tanker-vs-rwh-india) | [Pages](https://sanh2o.github.io/desal-vs-tanker-vs-rwh-india/) | India | Chennai, Bengaluru, Mumbai, Pune, Gurugram, and Jaipur: 125-year rainfall cistern sizing, STP reuse, tanker distance, desalination pumping head, and true ₹/kL full cost. |
+| [`stepwell-thermal-physics`](https://github.com/sanh2o/stepwell-thermal-physics) | [Pages](https://sanh2o.github.io/stepwell-thermal-physics/) | India | Rani ki Vav, Chand Baori, Adalaj, Agrasen ki Baoli, and Hampi: solar shading geometry, deep-earth thermal damping, evaporative water cooling, and what happens when the water table drops. |
+| [`iron-pillar-vs-modern-corrosion`](https://github.com/sanh2o/iron-pillar-vs-modern-corrosion) | [Pages](https://sanh2o.github.io/iron-pillar-vs-modern-corrosion/) | India | Sixteen centuries of Delhi's Iron Pillar modeled via high-phosphorus misawite passivation and ISO 9223 atmospheric corrosion dose-response across Mumbai salt spray, Konark, Chennai, and modern SO₂. |
 
-### 2. Mobility, Transit & Electric Grids (25 repos)
+### 2. Mobility, Transit & Electric Grids (27 repos)
 *Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
 
 | Repository | Live | Scope | Summary |
@@ -91,6 +93,8 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`alberta-datacenter-grid-queue`](https://github.com/sanh2o/alberta-datacenter-grid-queue) | [Pages](https://sanh2o.github.io/alberta-datacenter-grid-queue/) | Canada | Archived AESO Connection Project List joined to merit-order generation dispatch: what happens to pool prices, gas peakers, and reserve margins as 10%–50% of queued AI loads connect. |
 | [`last-mile-metro-feeder-india`](https://github.com/sanh2o/last-mile-metro-feeder-india) | [Pages](https://sanh2o.github.io/last-mile-metro-feeder-india/) | India | Pune, Bengaluru, Mumbai, Delhi, Hyderabad, and Kochi: OSM station spacing, walk heat penalty, auto-rickshaw feeder fares, transfer delays, and the trip distance where a metro beats a scooter. |
 | [`two-wheeler-battery-swap-india`](https://github.com/sanh2o/two-wheeler-battery-swap-india) | [Pages](https://sanh2o.github.io/two-wheeler-battery-swap-india/) | India | Gig rider, office commuter, and student profiles compared across petrol, home-charged EV, and swap-station EVs: 7 PM cabinet stockout queues, 42°C battery aging, and the GST split. |
+| [`parking-land-value-audit`](https://github.com/sanh2o/parking-land-value-audit) | [Pages](https://sanh2o.github.io/parking-land-value-audit/) | Global, India, USA | Mumbai, Bengaluru, London, New York, and Singapore: OSM street geometry, public land-value benchmarks, cruising-for-parking delay, and how many bus riders or shade trees one parking bay displaces. |
+| [`commute-time-vs-rent-frontier`](https://github.com/sanh2o/commute-time-vs-rent-frontier) | [Pages](https://sanh2o.github.io/commute-time-vs-rent-frontier/) | Global, India, Canada | Mumbai, Bengaluru, Pune, Vancouver, Toronto, and London: real OSM corridor speeds, transit vs. vehicle depreciation, value of time, and the distance beyond which cheaper rent costs more overall. |
 
 ### 3. Civic Institutions, Standards, Housing & Economy (7 repos)
 *Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
@@ -117,7 +121,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`medscope-workbench`](https://github.com/sanh2o/medscope-workbench) | Repo | Global | Side-by-side open-weight medical AI evaluation workbench (CXR, derm, clinical text) with consensus and RadEval scoring. |
 | [`generic-drug-cost-floor`](https://github.com/sanh2o/generic-drug-cost-floor) | [Pages](https://sanh2o.github.io/generic-drug-cost-floor/) | Global, India, Canada, USA | Twenty-five WHO essential medicines decomposed from active-ingredient kg price and Schedule-M tableting cost to public Jan Aushadhi, Canadian, NHS Drug Tariff, and US NADAC benchmarks. |
 
-### 5. Industry, Automation, Languages & Portfolio Hub (10 repos)
+### 5. Industry, Automation, Languages & Portfolio Hub (11 repos)
 *Topics: [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) · [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta)*
 
 | Repository | Live | Scope | Summary |
@@ -132,6 +136,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`sanh2o.github.io`](https://github.com/sanh2o/sanh2o.github.io) | [Pages](https://sanh2o.github.io/) | Global | Public portfolio catalog, category index, and unified sitemap linking all live GitHub Pages applications. |
 | [`humanoid-vs-specialized-roi`](https://github.com/sanh2o/humanoid-vs-specialized-roi) | [Pages](https://sanh2o.github.io/humanoid-vs-specialized-roi/) | Global, India, Canada, USA | Six real facility tasks across Indian, Canadian, and US wage bands: speed penalty, 1-in-N human rescue rate, multi-shift utilization, and specialized conveyor vs. general humanoid payback. |
 | [`green-steel-cbam-calculator`](https://github.com/sanh2o/green-steel-cbam-calculator) | [Pages](https://sanh2o.github.io/green-steel-cbam-calculator/) | India, Global | Five steelmaking routes (BF-BOF, coal DRI-IF, gas DRI-EAF, green H₂-DRI-EAF, scrap EAF) with India vs. EU energy prices, EU ETS trajectory, CBAM border charges, and green-hydrogen breakeven. |
+| [`cold-storage-spoilage-india`](https://github.com/sanh2o/cold-storage-spoilage-india) | [Pages](https://sanh2o.github.io/cold-storage-spoilage-india/) | India | Lasalgaon onion, Kolar tomato, Agra potato, Ratnagiri mango, Shimla apple, and Nashik grape: IMD ambient heat vs. Arrhenius spoilage kinetics and off-grid solar cold-room payback. |
 
 ---
 
