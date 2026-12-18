@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **51 classified repositories** across 8 GitHub topic groups · **47 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **56 classified repositories** across 8 GitHub topic groups · **52 live GitHub Pages apps**
 
 ---
 
@@ -61,7 +61,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`tunnel-vs-ghat-india`](https://github.com/sanh2o/tunnel-vs-ghat-india) | [Pages](https://sanh2o.github.io/tunnel-vs-ghat-india/) | India | Mumbai–Pune Missing Link, Tamhini, Kasara, Shiradi, Zoji La, and Atal Tunnel: DEM climb physics, diesel/brake cost, landslide closures, ventilation, and payback traffic. |
 | [`desal-vs-tanker-vs-rwh-india`](https://github.com/sanh2o/desal-vs-tanker-vs-rwh-india) | [Pages](https://sanh2o.github.io/desal-vs-tanker-vs-rwh-india/) | India | Chennai, Bengaluru, Mumbai, Pune, Gurugram, and Jaipur: 125-year rainfall cistern sizing, STP reuse, tanker distance, desalination pumping head, and true ₹/kL full cost. |
 
-### 2. Mobility, Transit & Electric Grids (18 repos)
+### 2. Mobility, Transit & Electric Grids (23 repos)
 *Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
 
 | Repository | Live | Scope | Summary |
@@ -84,6 +84,11 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`cool-roof-vs-ac-india`](https://github.com/sanh2o/cool-roof-vs-ac-india) | [Pages](https://sanh2o.github.io/cool-roof-vs-ac-india/) | India | Twelve Indian cities from Nagpur and Delhi to Mumbai and Chennai: hourly thermal load, cool-roof albedo, solar-panel roof shading, AC COP, and slab-tariff bill savings. |
 | [`pumped-hydro-vs-bess-india`](https://github.com/sanh2o/pumped-hydro-vs-bess-india) | [Pages](https://sanh2o.github.io/pumped-hydro-vs-bess-india/) | India | Six Indian cliff sites from Sahyadri and Nilgiris to Purulia: GLO-30/90 head and L/H penstock ratios vs. LFP battery degradation and 2h–24h levelized storage cost. |
 | [`solar-pump-water-paradox`](https://github.com/sanh2o/solar-pump-water-paradox) | [Pages](https://sanh2o.github.io/solar-pump-water-paradox/) | India | Eight Indian agricultural districts: NASA POWER irradiance, borewell pumping head, DISCOM subsidy savings, and the feed-in tariff threshold where exporting solar beats pumping water. |
+| [`one-road-out-bc`](https://github.com/sanh2o/one-road-out-bc) | [Pages](https://sanh2o.github.io/one-road-out-bc/) | Canada | Sixteen BC communities tested for single-corridor chokepoints, OSRM detour multipliers, DriveBC closure vulnerability, and single-lane evacuation queue clearance times. |
+| [`bc-ferry-electrification-vs-bridge`](https://github.com/sanh2o/bc-ferry-electrification-vs-bridge) | [Pages](https://sanh2o.github.io/bc-ferry-electrification-vs-bridge/) | Canada | Six BC coastal routes: archived sailing reliability, Georgia Strait ERA5 wave downtime, battery-electric vs. diesel ferry TCO, and full-cost per crossing against a bridge or tunnel. |
+| [`heat-pump-vs-gas-canada`](https://github.com/sanh2o/heat-pump-vs-gas-canada) | [Pages](https://sanh2o.github.io/heat-pump-vs-gas-canada/) | Canada | Ten Canadian cities from Edmonton and Winnipeg to Vancouver and Montreal: 10-year ERA5 temperature histograms, cold-climate COP curves, dual-fuel switchover, carbon tax, and annual bills. |
+| [`dry-dams-bc-hydro`](https://github.com/sanh2o/dry-dams-bc-hydro) | [Pages](https://sanh2o.github.io/dry-dams-bc-hydro/) | Canada | Williston, Kinbasket, and Site C modeled with elevation-head storage physics and real hydrometric archives: how drought shrinks firm GWh and drives Mid-C import costs. |
+| [`alberta-datacenter-grid-queue`](https://github.com/sanh2o/alberta-datacenter-grid-queue) | [Pages](https://sanh2o.github.io/alberta-datacenter-grid-queue/) | Canada | Archived AESO Connection Project List joined to merit-order generation dispatch: what happens to pool prices, gas peakers, and reserve margins as 10%–50% of queued AI loads connect. |
 
 ### 3. Civic Institutions, Standards, Housing & Economy (7 repos)
 *Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
