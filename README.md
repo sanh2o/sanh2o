@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **45 classified repositories** across 8 GitHub topic groups · **41 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **51 classified repositories** across 8 GitHub topic groups · **47 live GitHub Pages apps**
 
 ---
 
@@ -42,7 +42,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 
 ## Five Systems-Thinking Pillars (All 40 Classified Repositories)
 
-### 1. Water, Climate, Geospatial & Heritage Audits (11 repos)
+### 1. Water, Climate, Geospatial & Heritage Audits (13 repos)
 *Topics: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits)*
 
 | Repository | Live | Scope | Summary |
@@ -58,8 +58,10 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`samrat-yantra-audit`](https://github.com/sanh2o/samrat-yantra-audit) | [Pages](https://sanh2o.github.io/samrat-yantra-audit/) | India | Penumbra and NASA/JPL DE441 audit of Jaipur's Brihat Samrat Yantra *"two-second precision"* claims (+ Bhangarh note). |
 | [`ellora-kailasa-quarry-audit`](https://github.com/sanh2o/ellora-kailasa-quarry-audit) | [Pages](https://sanh2o.github.io/ellora-kailasa-quarry-audit/) | India | Did artisans carve 400,000 tonnes of basalt at Ellora's Kailasa Temple in 18 years? Pit-volume geometry, chisel removal rates, active-face shoulder-room limits, and spoil haulage compared across four rock-cut monuments. |
 | [`magnetic-hill-ladakh-dem`](https://github.com/sanh2o/magnetic-hill-ladakh-dem) | [Pages](https://sanh2o.github.io/magnetic-hill-ladakh-dem/) | India, Global | Ladakh's Magnetic Hill and four global gravity hills tested against Copernicus DEM elevation profiles, horizon sightlines, neutral-gear rolling physics, and the magnetic field that uphill rolling would actually require. |
+| [`tunnel-vs-ghat-india`](https://github.com/sanh2o/tunnel-vs-ghat-india) | [Pages](https://sanh2o.github.io/tunnel-vs-ghat-india/) | India | Mumbai–Pune Missing Link, Tamhini, Kasara, Shiradi, Zoji La, and Atal Tunnel: DEM climb physics, diesel/brake cost, landslide closures, ventilation, and payback traffic. |
+| [`desal-vs-tanker-vs-rwh-india`](https://github.com/sanh2o/desal-vs-tanker-vs-rwh-india) | [Pages](https://sanh2o.github.io/desal-vs-tanker-vs-rwh-india/) | India | Chennai, Bengaluru, Mumbai, Pune, Gurugram, and Jaipur: 125-year rainfall cistern sizing, STP reuse, tanker distance, desalination pumping head, and true ₹/kL full cost. |
 
-### 2. Mobility, Transit & Electric Grids (14 repos)
+### 2. Mobility, Transit & Electric Grids (18 repos)
 *Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
 
 | Repository | Live | Scope | Summary |
@@ -78,6 +80,10 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`ropeway-corridors-india`](https://github.com/sanh2o/ropeway-corridors-india) | [Pages](https://sanh2o.github.io/ropeway-corridors-india/) | India | Six Indian climbs (Shimla, Matheran, Sinhagad, Mussoorie, Varanasi, Kedarnath): Copernicus DEM elevation profiles, OSRM switchback detours, ERA5 wind downtime, MDG vs. 3S ropeways, break-even fare, and demand curves. |
 | [`balcony-solar-payback-global`](https://github.com/sanh2o/balcony-solar-payback-global) | [Pages](https://sanh2o.github.io/balcony-solar-payback-global/) | Global, India, Japan, Canada, USA | Berlin, Mumbai, Pune, Tokyo, Toronto, and New York: monthly solar irradiance, railing tilt and azimuth, opposite-building canyon shade, apartment base-load self-consumption, optional plug-in battery, and payback. |
 | [`suv-mass-lethality-physics`](https://github.com/sanh2o/suv-mass-lethality-physics) | [Pages](https://sanh2o.github.io/suv-mass-lethality-physics/) | Global, USA | US FARS/CRSS and UK STATS19 empirical body-type lethality paired with pedestrian impact logits, two-vehicle momentum transfer, the AASHO fourth-power pothole law, stopping distance, and EV battery weight penalty. |
+| [`sleeper-ev-trucks-india`](https://github.com/sanh2o/sleeper-ev-trucks-india) | [Pages](https://sanh2o.github.io/sleeper-ev-trucks-india/) | India | Six Indian highway freight corridors: DEM elevation grades, battery payload penalty, megawatt dhaba charging vs. battery swap queues, and break-even diesel price. |
+| [`cool-roof-vs-ac-india`](https://github.com/sanh2o/cool-roof-vs-ac-india) | [Pages](https://sanh2o.github.io/cool-roof-vs-ac-india/) | India | Twelve Indian cities from Nagpur and Delhi to Mumbai and Chennai: hourly thermal load, cool-roof albedo, solar-panel roof shading, AC COP, and slab-tariff bill savings. |
+| [`pumped-hydro-vs-bess-india`](https://github.com/sanh2o/pumped-hydro-vs-bess-india) | [Pages](https://sanh2o.github.io/pumped-hydro-vs-bess-india/) | India | Six Indian cliff sites from Sahyadri and Nilgiris to Purulia: GLO-30/90 head and L/H penstock ratios vs. LFP battery degradation and 2h–24h levelized storage cost. |
+| [`solar-pump-water-paradox`](https://github.com/sanh2o/solar-pump-water-paradox) | [Pages](https://sanh2o.github.io/solar-pump-water-paradox/) | India | Eight Indian agricultural districts: NASA POWER irradiance, borewell pumping head, DISCOM subsidy savings, and the feed-in tariff threshold where exporting solar beats pumping water. |
 
 ### 3. Civic Institutions, Standards, Housing & Economy (7 repos)
 *Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
