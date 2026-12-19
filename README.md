@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **72 classified repositories** across 8 GitHub topic groups · **68 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **73 classified repositories** across 8 GitHub topic groups · **69 live GitHub Pages apps**
 
 ---
 
@@ -126,7 +126,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`generic-drug-cost-floor`](https://github.com/sanh2o/generic-drug-cost-floor) | [Pages](https://sanh2o.github.io/generic-drug-cost-floor/) | Global, India, Canada, USA | Twenty-five WHO essential medicines decomposed from active-ingredient kg price and Schedule-M tableting cost to public Jan Aushadhi, Canadian, NHS Drug Tariff, and US NADAC benchmarks. |
 | [`hospital-er-bed-queue-physics`](https://github.com/sanh2o/hospital-er-bed-queue-physics) | [Pages](https://sanh2o.github.io/hospital-er-bed-queue-physics/) | Canada, Global | 1,969 Canadian ODHF facilities and specialist wait benchmarks paired with an Erlang-C and Kingman G/G/c bed-occupancy simulator showing ALC bed-blocking, flu surges, and ER boarding cliffs. |
 
-### 5. Industry, Automation, Languages & Portfolio Hub (12 repos)
+### 5. Industry, Automation, Languages & Portfolio Hub (13 repos)
 *Topics: [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) · [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta)*
 
 | Repository | Live | Scope | Summary |
@@ -143,6 +143,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`green-steel-cbam-calculator`](https://github.com/sanh2o/green-steel-cbam-calculator) | [Pages](https://sanh2o.github.io/green-steel-cbam-calculator/) | India, Global | Five steelmaking routes (BF-BOF, coal DRI-IF, gas DRI-EAF, green H₂-DRI-EAF, scrap EAF) with India vs. EU energy prices, EU ETS trajectory, CBAM border charges, and green-hydrogen breakeven. |
 | [`cold-storage-spoilage-india`](https://github.com/sanh2o/cold-storage-spoilage-india) | [Pages](https://sanh2o.github.io/cold-storage-spoilage-india/) | India | Lasalgaon onion, Kolar tomato, Agra potato, Ratnagiri mango, Shimla apple, and Nashik grape: IMD ambient heat vs. Arrhenius spoilage kinetics and off-grid solar cold-room payback. |
 | [`ev-vs-ice-factory-bom-audit`](https://github.com/sanh2o/ev-vs-ice-factory-bom-audit) | [Pages](https://sanh2o.github.io/ev-vs-ice-factory-bom-audit/) | Global | Subsystem-level factory bill of materials comparing ICE, bought-in EV, and vertically integrated EV architectures across pack $/kWh, vertical integration, and single-country chokepoint tariff shocks. |
+| [`knowledge-atlas`](https://github.com/sanh2o/knowledge-atlas) | [Pages](https://sanh2o.github.io/knowledge-atlas/) | India, Global | Unbroken evolutionary knowledge DAG (Pre-School S0 to Frontier S9) comparing 13 Indian curricula vs. 7 global benchmarks with 830 five-question mastery gates and 12 native languages. |
 
 ---
 
