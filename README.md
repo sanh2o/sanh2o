@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **73 classified repositories** across 8 GitHub topic groups · **69 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **78 classified repositories** across 8 GitHub topic groups · **74 live GitHub Pages apps**
 
 ---
 
@@ -42,7 +42,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 
 ## Five Systems-Thinking Pillars (All 40 Classified Repositories)
 
-### 1. Water, Climate, Geospatial & Heritage Audits (16 repos)
+### 1. Water, Climate, Geospatial & Heritage Audits (17 repos)
 *Topics: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits)*
 
 | Repository | Live | Scope | Summary |
@@ -63,8 +63,9 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`stepwell-thermal-physics`](https://github.com/sanh2o/stepwell-thermal-physics) | [Pages](https://sanh2o.github.io/stepwell-thermal-physics/) | India | Rani ki Vav, Chand Baori, Adalaj, Agrasen ki Baoli, and Hampi: solar shading geometry, deep-earth thermal damping, evaporative water cooling, and what happens when the water table drops. |
 | [`iron-pillar-vs-modern-corrosion`](https://github.com/sanh2o/iron-pillar-vs-modern-corrosion) | [Pages](https://sanh2o.github.io/iron-pillar-vs-modern-corrosion/) | India | Sixteen centuries of Delhi's Iron Pillar modeled via high-phosphorus misawite passivation and ISO 9223 atmospheric corrosion dose-response across Mumbai salt spray, Konark, Chennai, and modern SO₂. |
 | [`monsoon-dam-siltation-clock`](https://github.com/sanh2o/monsoon-dam-siltation-clock) | [Pages](https://sanh2o.github.io/monsoon-dam-siltation-clock/) | India | Bhakra, Hirakud, Tungabhadra, Nagarjuna Sagar, Koyna, Mettur, Ukai, and Tehri: 74-year IMD heavy-rain erosivity joined to CWC siltation rates, lost irrigation/hydro, and dredging vs. watershed trap economics. |
+| [`ancient-acoustics-physics-india`](https://github.com/sanh2o/ancient-acoustics-physics-india) | [Pages](https://sanh2o.github.io/ancient-acoustics-physics-india/) | India | Five Indian acoustic monuments modeled with Sabine/Eyring reverberation, ISO 9613-1 air absorption using IMD temperature seasonality, parabolic clap relays, and Euler-Bernoulli granite pillar pitch tuning. |
 
-### 2. Mobility, Transit & Electric Grids (30 repos)
+### 2. Mobility, Transit & Electric Grids (31 repos)
 *Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
 
 | Repository | Live | Scope | Summary |
@@ -99,8 +100,9 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`highway-speed-limit-lethality-audit`](https://github.com/sanh2o/highway-speed-limit-lethality-audit) | [Pages](https://sanh2o.github.io/highway-speed-limit-lethality-audit/) | Global | Four years of UK STATS19 crashes (2021–2024) by speed limit paired with stopping distance, kinetic energy, Tefft pedestrian fatality logits, and signalized urban corridor travel-time trade-offs. |
 | [`bc-housing-targets-scorecard`](https://github.com/sanh2o/bc-housing-targets-scorecard) | [Pages](https://sanh2o.github.io/bc-housing-targets-scorecard/) | Canada | Official BC municipal Housing Target Progress Reports parsed from ministry PDFs: net new units, demolitions, rental and below-market shares, required monthly pace, and approval-delay carrying costs. |
 | [`remote-diesel-microgrids-canada`](https://github.com/sanh2o/remote-diesel-microgrids-canada) | [Pages](https://sanh2o.github.io/remote-diesel-microgrids-canada/) | Canada | NRCan off-grid residential communities across Canada's North and coasts: diesel landed cost, latitude solar yield, battery autonomy, clean-energy capital grants, CO₂ avoided, and microgrid payback. |
+| [`rail-level-crossing-delay-audit`](https://github.com/sanh2o/rail-level-crossing-delay-audit) | [Pages](https://sanh2o.github.io/rail-level-crossing-delay-audit/) | India, USA, Canada, Global | Open multimodal rail densities across India, Chicago, Toronto, and Vancouver paired with D/D/1 shockwave queues, idling fuel/CO2, crash-risk social cost, and Road Over Bridge (ROB) payback years. |
 
-### 3. Civic Institutions, Standards, Housing & Economy (7 repos)
+### 3. Civic Institutions, Standards, Housing & Economy (8 repos)
 *Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
 
 | Repository | Live | Scope | Summary |
@@ -112,6 +114,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`money-atlas`](https://github.com/sanh2o/money-atlas) | [Pages](https://sanh2o.github.io/money-atlas/) | Canada | Interactive accounting lab tracing a bakery loan through commercial banking, central-bank settlement, trade, and FX. |
 | [`worldsim`](https://github.com/sanh2o/worldsim) | [Pages](https://sanh2o.github.io/worldsim/) | Global | Browser macroeconomics game (~180 IMF economies, central-bank/government/household seats, 14 historical crises). |
 | [`ris-india`](https://github.com/sanh2o/ris-india) | [Pages](https://sanh2o.github.io/ris-india/) | India | Development-stage reproducible research-integrity screening methodology and synthetic/aggregate transparency checks. |
+| [`global-stair-code-divergence`](https://github.com/sanh2o/global-stair-code-divergence) | [Pages](https://sanh2o.github.io/global-stair-code-divergence/) | Global, India, Canada, USA, Japan | Drag riser, going, and flight count to watch one staircase pass or fail verified IN, CA, US, UK, AU, and JP standards simultaneously—including India NBC’s 12-vs-15 riser contradiction and Blondel trip physics. |
 
 ### 4. Health, Medicine & Clinical AI (7 repos)
 *Topics: [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine)*
@@ -126,7 +129,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`generic-drug-cost-floor`](https://github.com/sanh2o/generic-drug-cost-floor) | [Pages](https://sanh2o.github.io/generic-drug-cost-floor/) | Global, India, Canada, USA | Twenty-five WHO essential medicines decomposed from active-ingredient kg price and Schedule-M tableting cost to public Jan Aushadhi, Canadian, NHS Drug Tariff, and US NADAC benchmarks. |
 | [`hospital-er-bed-queue-physics`](https://github.com/sanh2o/hospital-er-bed-queue-physics) | [Pages](https://sanh2o.github.io/hospital-er-bed-queue-physics/) | Canada, Global | 1,969 Canadian ODHF facilities and specialist wait benchmarks paired with an Erlang-C and Kingman G/G/c bed-occupancy simulator showing ALC bed-blocking, flu surges, and ER boarding cliffs. |
 
-### 5. Industry, Automation, Languages & Portfolio Hub (13 repos)
+### 5. Industry, Automation, Languages & Portfolio Hub (15 repos)
 *Topics: [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) · [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta)*
 
 | Repository | Live | Scope | Summary |
@@ -144,6 +147,8 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`cold-storage-spoilage-india`](https://github.com/sanh2o/cold-storage-spoilage-india) | [Pages](https://sanh2o.github.io/cold-storage-spoilage-india/) | India | Lasalgaon onion, Kolar tomato, Agra potato, Ratnagiri mango, Shimla apple, and Nashik grape: IMD ambient heat vs. Arrhenius spoilage kinetics and off-grid solar cold-room payback. |
 | [`ev-vs-ice-factory-bom-audit`](https://github.com/sanh2o/ev-vs-ice-factory-bom-audit) | [Pages](https://sanh2o.github.io/ev-vs-ice-factory-bom-audit/) | Global | Subsystem-level factory bill of materials comparing ICE, bought-in EV, and vertically integrated EV architectures across pack $/kWh, vertical integration, and single-country chokepoint tariff shocks. |
 | [`knowledge-atlas`](https://github.com/sanh2o/knowledge-atlas) | [Pages](https://sanh2o.github.io/knowledge-atlas/) | India, Global | Unbroken evolutionary knowledge DAG (Pre-School S0 to Frontier S9) comparing 13 Indian curricula vs. 7 global benchmarks with 830 five-question mastery gates and 12 native languages. |
+| [`indic-llm-token-tax`](https://github.com/sanh2o/indic-llm-token-tax) | [Pages](https://sanh2o.github.io/indic-llm-token-tax/) | India, Global | Twelve Indian languages across 240 parallel sentences from BharataBhashaAtlas: UTF-8 byte inflation, akshara density, BPE token multipliers, context-window shrinkage, and monthly API cost tax vs. English. |
+| [`indian-cinema-format-compression`](https://github.com/sanh2o/indian-cinema-format-compression) | [Pages](https://sanh2o.github.io/indian-cinema-format-compression/) | India | Pure aggregate physics of 171k Indian film songs and 44k movies (1940–2026): song duration peaked at 5m 11s on cassettes before streaming pulled it back toward 3m 46s, while runtimes shrank from 146 to 122 min. |
 
 ---
 
