@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **88 classified repositories** across 8 GitHub topic groups · **84 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **93 classified repositories** across 8 GitHub topic groups · **89 live GitHub Pages apps**
 
 ---
 
@@ -67,7 +67,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`rain-gauge-blindspot-physics`](https://github.com/sanh2o/rain-gauge-blindspot-physics) | [Pages](https://sanh2o.github.io/rain-gauge-blindspot-physics/) | Global, India, USA | DroughtInterpLab thinning benchmarks and real US/India network spacings paired with swept-area storm miss probability, exponential peak attenuation, and IoT rain-gauge vs. Doppler radar detection cost. |
 | [`india-solar-noon-timezone-audit`](https://github.com/sanh2o/india-solar-noon-timezone-audit) | [Pages](https://sanh2o.github.io/india-solar-noon-timezone-audit/) | India | Twelve Indian longitudes from Dwarka (69°E) to Dong (97°E) joined with 2015–2024 IMD temperature grids: compares IST (+5:30), +6:00 shift, Two-Zone Split, and Chai Bagaan (+6:30) on sunrise alignment and lighting power. |
 
-### 2. Mobility, Transit & Electric Grids (34 repos)
+### 2. Mobility, Transit & Electric Grids (37 repos)
 *Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
 
 | Repository | Live | Scope | Summary |
@@ -106,8 +106,11 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`indian-rail-halt-energy-audit`](https://github.com/sanh2o/indian-rail-halt-energy-audit) | [Pages](https://sanh2o.github.io/indian-rail-halt-energy-audit/) | India | 9,999 NTES trains and 548k stops paired with Davis resistance and kinetic braking/re-acceleration kinematics: compare cutting halts against expensive top-speed upgrades and regenerative braking. |
 | [`grid-inertia-blackout-clock`](https://github.com/sanh2o/grid-inertia-blackout-clock) | [Pages](https://sanh2o.github.io/grid-inertia-blackout-clock/) | Global, Japan, India | Discrete swing-equation frequency simulator across six 50/60 Hz island and regional grids: renewable inverter share, RoCoF, frequency nadir, UFLS load-shed stages, synchronous condensers, and grid-forming BESS FFR. |
 | [`mumbai-suburban-dwell-cliff`](https://github.com/sanh2o/mumbai-suburban-dwell-cliff) | [Pages](https://sanh2o.github.io/mumbai-suburban-dwell-cliff/) | India | Six Mumbai WR, CR, and Harbour corridors modeled with crush-load boarding feedback, bunching instability, fixed-block vs. CBTC moving-block headway, 12- vs. 15-car rakes, and AC automatic doors. |
+| [`solar-epbt-sand-to-sun`](https://github.com/sanh2o/solar-epbt-sand-to-sun) | [Pages](https://sanh2o.github.io/solar-epbt-sand-to-sun/) | Global, India, Canada | Twelve sand-to-module manufacturing stages across seven solar cell architectures (TOPCon, PERC, HJT, BC, CdTe, perovskite): computes Energy Payback Time, Carbon Payback Time, and 30-year EROI across eight global climates. |
+| [`india-bus-srtu-vs-private`](https://github.com/sanh2o/india-bus-srtu-vs-private) | [Pages](https://sanh2o.github.io/india-bus-srtu-vs-private/) | India | Audited SRTU fleet counts, MoRTH total registrations, KMPL, and state SERC vs. solar-blended EV tariffs across 32 Indian states and UTs: unit economics comparing public diesel, private diesel, and GCC e-buses. |
+| [`canada-rural-parcel-density-cliff`](https://github.com/sanh2o/canada-rural-parcel-density-cliff) | [Pages](https://sanh2o.github.io/canada-rural-parcel-density-cliff/) | Canada | Canadian sorting-plant and delivery-base counts paired with Beardwood-Halton-Hammersley routing physics: compares 5-day doorstep delivery, 2-day alternating routes, and community parcel lockers across density zones. |
 
-### 3. Civic Institutions, Standards, Housing & Economy (8 repos)
+### 3. Civic Institutions, Standards, Housing & Economy (9 repos)
 *Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
 
 | Repository | Live | Scope | Summary |
@@ -120,6 +123,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`worldsim`](https://github.com/sanh2o/worldsim) | [Pages](https://sanh2o.github.io/worldsim/) | Global | Browser macroeconomics game (~180 IMF economies, central-bank/government/household seats, 14 historical crises). |
 | [`ris-india`](https://github.com/sanh2o/ris-india) | [Pages](https://sanh2o.github.io/ris-india/) | India | Development-stage reproducible research-integrity screening methodology and synthetic/aggregate transparency checks. |
 | [`global-stair-code-divergence`](https://github.com/sanh2o/global-stair-code-divergence) | [Pages](https://sanh2o.github.io/global-stair-code-divergence/) | Global, India, Canada, USA, Japan | Drag riser, going, and flight count to watch one staircase pass or fail verified IN, CA, US, UK, AU, and JP standards simultaneously—including India NBC’s 12-vs-15 riser contradiction and Blondel trip physics. |
+| [`india-tax-act-rewrite-audit`](https://github.com/sanh2o/india-tax-act-rewrite-audit) | [Pages](https://sanh2o.github.io/india-tax-act-rewrite-audit/) | India | Aggregate concordance audit across 834 paired Income-tax Act 1961↔2025 sections and 76,289 public court citations (zero PII or case quotes): Lorenz concentration curve and practitioner transition hours. |
 
 ### 4. Health, Medicine & Clinical AI (10 repos)
 *Topics: [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine)*
@@ -137,7 +141,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`drug-shortage-contagion-audit`](https://github.com/sanh2o/drug-shortage-contagion-audit) | [Pages](https://sanh2o.github.io/drug-shortage-contagion-audit/) | Global, India, USA, Japan | 1,483 public regulatory events across US FDA, EU EMA, UK MHRA, Japan MHLW, and India CDSCO (time order only, never unproven causation) paired with hospital buffer-stock depletion and stockpile economics. |
 | [`canada-age-healthcare-spending-wave`](https://github.com/sanh2o/canada-age-healthcare-spending-wave) | [Pages](https://sanh2o.github.io/canada-age-healthcare-spending-wave/) | Canada | Public-report relative age-spending multipliers across eight Canadian provinces: projects how demographic aging alone lifts healthcare budgets (2024–2045) against medical inflation, healthy aging, and worker inflows. |
 
-### 5. Industry, Automation, Languages & Portfolio Hub (17 repos)
+### 5. Industry, Automation, Languages & Portfolio Hub (18 repos)
 *Topics: [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) · [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta)*
 
 | Repository | Live | Scope | Summary |
@@ -159,6 +163,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`indian-cinema-format-compression`](https://github.com/sanh2o/indian-cinema-format-compression) | [Pages](https://sanh2o.github.io/indian-cinema-format-compression/) | India | Pure aggregate physics of 171k Indian film songs and 44k movies (1940–2026): song duration peaked at 5m 11s on cassettes before streaming pulled it back toward 3m 46s, while runtimes shrank from 146 to 122 min. |
 | [`ore-grade-rock-mountain-audit`](https://github.com/sanh2o/ore-grade-rock-mountain-audit) | [Pages](https://sanh2o.github.io/ore-grade-rock-mountain-audit/) | Global, India | Seventy-five ManufacturingAtlas mineral records modeled with hyperbolic ore-grade depletion, waste-rock strip ratios, Bond Work Index crushing energy, and urban-mining recycling savings across 5 products. |
 | [`food-miles-carbon-paradox`](https://github.com/sanh2o/food-miles-carbon-paradox) | [Pages](https://sanh2o.github.io/food-miles-carbon-paradox/) | Global, India, Canada | Thirty-eight food supply records paired with IPCC/IMO freight factors: compares farm production, bulk ship, rail, reefer truck, air cargo, off-season cold storage, and winter heated greenhouses. |
+| [`curriculum-prerequisite-bottlenecks`](https://github.com/sanh2o/curriculum-prerequisite-bottlenecks) | [Pages](https://sanh2o.github.io/curriculum-prerequisite-bottlenecks/) | India, Global | 156 nodes and 336 prerequisite edges from KnowledgeAtlas across 13 Indian and 7 global curricula: quantifies transitive downstream breakage when a single keystone concept is delayed or taught by rote. |
 
 ---
 
