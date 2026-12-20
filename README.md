@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **103 classified repositories** across 8 GitHub topic groups · **99 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **113 classified repositories** across 8 GitHub topic groups · **109 live GitHub Pages apps**
 
 ---
 
@@ -42,7 +42,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 
 ## Five Systems-Thinking Pillars (All 40 Classified Repositories)
 
-### 1. Water, Climate, Geospatial & Heritage Audits (21 repos)
+### 1. Water, Climate, Geospatial & Heritage Audits (23 repos)
 *Topics: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits)*
 
 | Repository | Live | Scope | Summary |
@@ -68,8 +68,10 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`india-solar-noon-timezone-audit`](https://github.com/sanh2o/india-solar-noon-timezone-audit) | [Pages](https://sanh2o.github.io/india-solar-noon-timezone-audit/) | India | Twelve Indian longitudes from Dwarka (69°E) to Dong (97°E) joined with 2015–2024 IMD temperature grids: compares IST (+5:30), +6:00 shift, Two-Zone Split, and Chai Bagaan (+6:30) on sunrise alignment and lighting power. |
 | [`panchang-festival-split-clock`](https://github.com/sanh2o/panchang-festival-split-clock) | [Pages](https://sanh2o.github.io/panchang-festival-split-clock/) | India, Global | 3,559 daily IMD Rashtriya Panchang rows (162 kshaya skips) plus 1959–1992 archive and 1,448 festival dates: models how lunar velocity (19.9–26.8 h tithis) and sunrise longitude flip festival dates from Kolkata to Vancouver. |
 | [`monsoon-whiplash-buffer-audit`](https://github.com/sanh2o/monsoon-whiplash-buffer-audit) | [Pages](https://sanh2o.github.io/monsoon-whiplash-buffer-audit/) | India | Uses 125 years of IMD district rainfall and PET metrics (65 dual-significant whiplash districts) to size carryover storage multipliers when dry spells and extreme-rain share rise even under a flat annual mean. |
+| [`open-calc-water-climate`](https://github.com/sanh2o/open-calc-water-climate) | [Pages](https://sanh2o.github.io/open-calc-water-climate/) | Global, India, Canada | 26 interactive open-data calculation studies covering reservoirs, groundwater, subsidence, floods, heat islands, glaciers, rivers, and coastal risks worldwide. |
+| [`open-calc-time-heritage`](https://github.com/sanh2o/open-calc-time-heritage) | [Pages](https://sanh2o.github.io/open-calc-time-heritage/) | Global, India, Canada | 20 interactive open-data calculation studies covering ancient aqueducts, qanats, terraces, pyramids, calendar drift, star compasses, and folk weather forecasts. |
 
-### 2. Mobility, Transit & Electric Grids (37 repos)
+### 2. Mobility, Transit & Electric Grids (39 repos)
 *Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
 
 | Repository | Live | Scope | Summary |
@@ -111,8 +113,10 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`solar-epbt-sand-to-sun`](https://github.com/sanh2o/solar-epbt-sand-to-sun) | [Pages](https://sanh2o.github.io/solar-epbt-sand-to-sun/) | Global, India, Canada | Twelve sand-to-module manufacturing stages across seven solar cell architectures (TOPCon, PERC, HJT, BC, CdTe, perovskite): computes Energy Payback Time, Carbon Payback Time, and 30-year EROI across eight global climates. |
 | [`india-bus-srtu-vs-private`](https://github.com/sanh2o/india-bus-srtu-vs-private) | [Pages](https://sanh2o.github.io/india-bus-srtu-vs-private/) | India | Audited SRTU fleet counts, MoRTH total registrations, KMPL, and state SERC vs. solar-blended EV tariffs across 32 Indian states and UTs: unit economics comparing public diesel, private diesel, and GCC e-buses. |
 | [`canada-rural-parcel-density-cliff`](https://github.com/sanh2o/canada-rural-parcel-density-cliff) | [Pages](https://sanh2o.github.io/canada-rural-parcel-density-cliff/) | Canada | Canadian sorting-plant and delivery-base counts paired with Beardwood-Halton-Hammersley routing physics: compares 5-day doorstep delivery, 2-day alternating routes, and community parcel lockers across density zones. |
+| [`open-calc-mobility`](https://github.com/sanh2o/open-calc-mobility) | [Pages](https://sanh2o.github.io/open-calc-mobility/) | Global, India, Canada | 22 interactive open-data calculation studies covering transit queues, speed breakers, parking, BRT corridors, ferries, canals, and urban mobility across India, Africa, Latin America, Europe, and North America. |
+| [`open-calc-energy-grid`](https://github.com/sanh2o/open-calc-energy-grid) | [Pages](https://sanh2o.github.io/open-calc-energy-grid/) | Global, India, Canada | 22 interactive open-data calculation studies covering load-shedding, diesel gensets, solar dust, cooling peaks, EVs, transmission losses, heat pumps, and new grid loads. |
 
-### 3. Civic Institutions, Standards, Housing & Economy (12 repos)
+### 3. Civic Institutions, Standards, Housing & Economy (14 repos)
 *Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
 
 | Repository | Live | Scope | Summary |
@@ -129,8 +133,10 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`global-nitrate-unit-trap`](https://github.com/sanh2o/global-nitrate-unit-trap) | [Pages](https://sanh2o.github.io/global-nitrate-unit-trap/) | Global, India, Canada | Cross-code comparison of 7 verified drinking-water nitrate and nitrite rules (AU, CA, EU, IN, JP, UK, US): exact 4.43× stoichiometry trap, ratio-sum checks, WHO infant safety margin, and RO vs. ion-exchange removal cost. |
 | [`working-capital-cash-illusion`](https://github.com/sanh2o/working-capital-cash-illusion) | [Pages](https://sanh2o.github.io/working-capital-cash-illusion/) | Global | Extracts standardized annual US SEC EDGAR XBRL CompanyFacts across public non-financial issuers to compute DIO, DSO, DPO, Cash Conversion Cycle, and OCF/NI ratios—with an interactive growth cash-trap simulator. |
 | [`canada-shrinking-household-illusion`](https://github.com/sanh2o/canada-shrinking-household-illusion) | [Pages](https://sanh2o.github.io/canada-shrinking-household-illusion/) | Canada | Exact multiplicative decomposition of 20 years of public StatCan population, dwelling, completion, and rent series across Canada and its CMAs: separates population growth from shrinking persons-per-household demand. |
+| [`open-calc-law-governance`](https://github.com/sanh2o/open-calc-law-governance) | [Pages](https://sanh2o.github.io/open-calc-law-governance/) | Global, India, Canada | 20 interactive open-data calculation studies covering statute inflation, tax float, tribunal backlogs, stamp duties, electoral formulas, copyright terms, and land fragmentation. |
+| [`open-calc-finance-ops`](https://github.com/sanh2o/open-calc-finance-ops) | [Pages](https://sanh2o.github.io/open-calc-finance-ops/) | Global, India, Canada | 16 interactive open-data calculation studies covering payment rails, remittances, inflation half-life, shrinkflation, bond duration, mortgages, pensions, and sovereign debt math. |
 
-### 4. Health, Medicine & Clinical AI (10 repos)
+### 4. Health, Medicine & Clinical AI (11 repos)
 *Topics: [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine)*
 
 | Repository | Live | Scope | Summary |
@@ -145,8 +151,9 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`rural-er-closure-golden-hour`](https://github.com/sanh2o/rural-er-closure-golden-hour) | [Pages](https://sanh2o.github.io/rural-er-closure-golden-hour/) | Canada | Archived Northern Health ER status snapshots paired with BC mountain highway detours, winter snow speed penalties, cardiac/stroke survival decay curves, and locum physician vs. medevac costs. |
 | [`drug-shortage-contagion-audit`](https://github.com/sanh2o/drug-shortage-contagion-audit) | [Pages](https://sanh2o.github.io/drug-shortage-contagion-audit/) | Global, India, USA, Japan | 1,483 public regulatory events across US FDA, EU EMA, UK MHRA, Japan MHLW, and India CDSCO (time order only, never unproven causation) paired with hospital buffer-stock depletion and stockpile economics. |
 | [`canada-age-healthcare-spending-wave`](https://github.com/sanh2o/canada-age-healthcare-spending-wave) | [Pages](https://sanh2o.github.io/canada-age-healthcare-spending-wave/) | Canada | Public-report relative age-spending multipliers across eight Canadian provinces: projects how demographic aging alone lifts healthcare budgets (2024–2045) against medical inflation, healthy aging, and worker inflows. |
+| [`open-calc-health-medicine`](https://github.com/sanh2o/open-calc-health-medicine) | [Pages](https://sanh2o.github.io/open-calc-health-medicine/) | Global, India, Canada | 20 interactive open-data calculation studies covering blood banks, hospital queues, cataract workflows, drug pricing, diagnostics, noise dose, and textbook epidemiology. |
 
-### 5. Industry, Automation, Languages & Portfolio Hub (23 repos)
+### 5. Industry, Automation, Languages & Portfolio Hub (26 repos)
 *Topics: [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) · [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta)*
 
 | Repository | Live | Scope | Summary |
@@ -174,6 +181,9 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`dark-building-automation-myth`](https://github.com/sanh2o/dark-building-automation-myth) | [Pages](https://sanh2o.github.io/dark-building-automation-myth/) | Global | Models human, hybrid, and fully dark operation across 10 building workflows (elder care, kitchen, laundry, cafe, produce, cross-dock, warehouse): tests how one stubborn step caps throughput, rent savings, and HVAC credit. |
 | [`language-ambiguity-clarity-audit`](https://github.com/sanh2o/language-ambiguity-clarity-audit) | [Pages](https://sanh2o.github.io/language-ambiguity-clarity-audit/) | India, Global | Audits orthographic depth, homophony, syncretism, deictic collapse, and boundary ambiguity across 18 languages plus 13 mutual-intelligibility pairs: separates spoken closeness from script and reading-acquisition barriers. |
 | [`regulatory-certification-wall`](https://github.com/sanh2o/regulatory-certification-wall) | [Pages](https://sanh2o.github.io/regulatory-certification-wall/) | Global, India | Combines direct certification fees, multi-year approval queues, patent-cliff windows, and frontier-pace erosion across regulated industries: models sequential vs. parallel filing paths and delay NPV penalties. |
+| [`open-calc-industry-food`](https://github.com/sanh2o/open-calc-industry-food) | [Pages](https://sanh2o.github.io/open-calc-industry-food/) | Global, India, Canada | 24 interactive open-data calculation studies covering pallets, containers, e-waste, LCA, cold chains, fertilizers, factory BOMs, and supply-chain bottlenecks. |
+| [`open-calc-language-culture`](https://github.com/sanh2o/open-calc-language-culture) | [Pages](https://sanh2o.github.io/open-calc-language-culture/) | Global, India, Canada | 20 interactive open-data calculation studies covering translations, SMS character taxes, cinema loudness, admission selectivity, research integrity, chess Elo, penalties, and DLS curves. |
+| [`open-calc-patterns-systems`](https://github.com/sanh2o/open-calc-patterns-systems) | [Pages](https://sanh2o.github.io/open-calc-patterns-systems/) | Global, India, Canada | 10 interactive open-data calculation studies covering subsea cable latency, funnel plots, Simpson's paradox, Wright's law, Kingman queues, Benford's law, LEO reentry, Zipf cities, and network cascades. |
 
 ---
 
