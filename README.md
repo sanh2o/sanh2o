@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **120 classified repositories** across 8 GitHub topic groups · **121 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **122 classified repositories** across 8 GitHub topic groups · **124 live GitHub Pages apps**
 
 ---
 
@@ -42,7 +42,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 
 ## Five Systems-Thinking Pillars (All Classified Repositories)
 
-### 1. Water, Climate, Geospatial & Heritage Audits (23 repos)
+### 1. Water, Climate, Geospatial & Heritage Audits (24 repos)
 *Topics: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits)*
 
 | Repository | Live | Scope | Summary |
@@ -50,6 +50,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`india-geo-harness`](https://github.com/sanh2o/india-geo-harness) | [Pages](https://sanh2o.github.io/india-geo-harness/) | India | Non-destructive Pan-India geospatial explorer (DEM, OSM spine, IMD climate, pumping counterfactuals, plus v2 Civic Layers: catchment/"IS NOT IN" resolver, tender pilot & video corridors). |
 | [`global-flood-bench`](https://github.com/sanh2o/global-flood-bench) | [Pages](https://sanh2o.github.io/global-flood-bench/) | Global, IN, US, CA | Five historical watershed flood replays, model failure inspection, and local catchment testing with evidence ratings. |
 | [`india-monsoon-water`](https://github.com/sanh2o/india-monsoon-water) | [Pages](https://sanh2o.github.io/india-monsoon-water/) | India | 125-year (1901–2025) IMD rainfall atlas across 641 districts with rooftop RWH & aquifer recharge simulator. |
+| [`india-water-sim`](https://github.com/sanh2o/india-water-sim) | [Pages](https://sanh2o.github.io/india-water-sim/) | India | Hybrid 511-sub-basin daily hydrology simulator (CAMELS-IND + Copernicus DEM), calibrated HBV-light water balance, and rule-curve reservoirs (5 showcase years in Pages). |
 | [`drought-interp-lab`](https://github.com/sanh2o/drought-interp-lab) | [Pages](https://sanh2o.github.io/drought-interp-lab/) | USA | 13-method spatial drought interpolation benchmark across 7 indices, 3 CONUS networks, and conformal intervals. |
 | [`retro-engineering`](https://github.com/sanh2o/retro-engineering) | [Pages](https://sanh2o.github.io/retro-engineering/) | India | Historical engineering audit of Khadakwasla Dam gates, archival accounts, reproducible geometry tests, and paper. |
 | [`hydrogis-solve`](https://github.com/sanh2o/hydrogis-solve) | Repo | Global | Reproducible hydrology & GIS open-problem benchmark pipeline (including exact 4×4 and open 5×5 OCN grid bounds). |
@@ -71,12 +72,13 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`open-calc-water-climate`](https://github.com/sanh2o/open-calc-water-climate) | [Pages](https://sanh2o.github.io/open-calc-water-climate/) | Global, India, Canada | 26 interactive open-data calculation studies covering reservoirs, groundwater, subsidence, floods, heat islands, glaciers, rivers, and coastal risks worldwide. |
 | [`open-calc-time-heritage`](https://github.com/sanh2o/open-calc-time-heritage) | [Pages](https://sanh2o.github.io/open-calc-time-heritage/) | Global, India, Canada | 20 interactive open-data calculation studies covering ancient aqueducts, qanats, terraces, pyramids, calendar drift, star compasses, and folk weather forecasts. |
 
-### 2. Mobility, Transit & Electric Grids (39 repos)
+### 2. Mobility, Transit & Electric Grids (40 repos)
 *Topics: [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) · [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids)*
 
 | Repository | Live | Scope | Summary |
 |---|---|---|---|
 | [`margagrid`](https://github.com/sanh2o/margagrid) | [Pages](https://sanh2o.github.io/margagrid/) | Global, US, CA, IN | Continental OSM road/multimodal spines, empirical crash/actuarial ledger, and playable 3-city AV & EV simulator. |
+| [`nagara-atlas`](https://github.com/sanh2o/nagara-atlas) | [Pages](https://sanh2o.github.io/nagara-atlas/) | Global, India | Eight real cities at one 48 km scale beside a tested, car-free design for 10 million people in a hot, humid desert (`v0.1`). |
 | [`india-rail-sim`](https://github.com/sanh2o/india-rail-sim) | [Pages](https://sanh2o.github.io/india-rail-sim/) | India | Browser simulator of the Indian Railways network (8,986 stations, 9,999 trains, timetable & operating scenarios). |
 | [`mumbai-rail-sim`](https://github.com/sanh2o/mumbai-rail-sim) | [Pages](https://sanh2o.github.io/mumbai-rail-sim/) | India | Multi-view browser traffic-control simulator of the Mumbai Suburban Railway (6 corridors, 4 views, 6 scenarios). |
 | [`india-bus-atlas`](https://github.com/sanh2o/india-bus-atlas) | [Pages](https://sanh2o.github.io/india-bus-atlas/) | India | Pan-India 20-year electric bus transition atlas across 26 states & UTs (74 GTFS feeds, 68,066 routes, solar hubs). |
