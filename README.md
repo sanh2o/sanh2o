@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **113 classified repositories** across 8 GitHub topic groups · **109 live GitHub Pages apps**
+> **Interactive catalog:** [sanh2o.github.io](https://sanh2o.github.io/) · **120 classified repositories** across 8 GitHub topic groups · **121 live GitHub Pages apps**
 
 ---
 
@@ -40,7 +40,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 
 ---
 
-## Five Systems-Thinking Pillars (All 40 Classified Repositories)
+## Five Systems-Thinking Pillars (All Classified Repositories)
 
 ### 1. Water, Climate, Geospatial & Heritage Audits (23 repos)
 *Topics: [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) · [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits)*
@@ -116,7 +116,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`open-calc-mobility`](https://github.com/sanh2o/open-calc-mobility) | [Pages](https://sanh2o.github.io/open-calc-mobility/) | Global, India, Canada | 22 interactive open-data calculation studies covering transit queues, speed breakers, parking, BRT corridors, ferries, canals, and urban mobility across India, Africa, Latin America, Europe, and North America. |
 | [`open-calc-energy-grid`](https://github.com/sanh2o/open-calc-energy-grid) | [Pages](https://sanh2o.github.io/open-calc-energy-grid/) | Global, India, Canada | 22 interactive open-data calculation studies covering load-shedding, diesel gensets, solar dust, cooling peaks, EVs, transmission losses, heat pumps, and new grid loads. |
 
-### 3. Civic Institutions, Standards, Housing & Economy (14 repos)
+### 3. Civic Institutions, Standards, Housing & Economy (17 repos)
 *Topics: [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy)*
 
 | Repository | Live | Scope | Summary |
@@ -126,6 +126,9 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`setu`](https://github.com/sanh2o/setu) | [Pages](https://sanh2o.github.io/setu/) | India | Zero-LLM, span-cited Income-tax Act 1961 ↔ 2025 concordance (914 sections), PAN-scrubbed SC/HC rulings, and browser-local Statutory Clock Explorer. |
 | [`canada-no-vacancy`](https://github.com/sanh2o/canada-no-vacancy) | [Pages](https://sanh2o.github.io/canada-no-vacancy/) | Canada | Municipality-level time series of Canada's population vs. housing stock (2006–2025) from StatCan and CMHC open data. |
 | [`money-atlas`](https://github.com/sanh2o/money-atlas) | [Pages](https://sanh2o.github.io/money-atlas/) | Canada | Interactive accounting lab tracing a bakery loan through commercial banking, central-bank settlement, trade, and FX. |
+| [`finance-atlas`](https://github.com/sanh2o/finance-atlas) | [Pages](https://sanh2o.github.io/finance-atlas/) | USA | Where 37 large companies put their cash, from their own SEC filings. |
+| [`terabharatframe`](https://github.com/sanh2o/terabharatframe) | [Pages](https://sanh2o.github.io/terabharatframe/) | India | Who governs what: 21 areas of government tied to constitutional entries and ministries. |
+| [`itat-case-atlas`](https://github.com/sanh2o/itat-case-atlas) | [Pages](https://sanh2o.github.io/itat-case-atlas/) | India | How 7,777 income-tax appeals ended, in totals only. |
 | [`worldsim`](https://github.com/sanh2o/worldsim) | [Pages](https://sanh2o.github.io/worldsim/) | Global | Browser macroeconomics game (~180 IMF economies, central-bank/government/household seats, 14 historical crises). |
 | [`ris-india`](https://github.com/sanh2o/ris-india) | [Pages](https://sanh2o.github.io/ris-india/) | India | Development-stage reproducible research-integrity screening methodology and synthetic/aggregate transparency checks. |
 | [`global-stair-code-divergence`](https://github.com/sanh2o/global-stair-code-divergence) | [Pages](https://sanh2o.github.io/global-stair-code-divergence/) | Global, India, Canada, USA, Japan | Drag riser, going, and flight count to watch one staircase pass or fail verified IN, CA, US, UK, AU, and JP standards simultaneously—including India NBC’s 12-vs-15 riser contradiction and Blondel trip physics. |
@@ -136,7 +139,7 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`open-calc-law-governance`](https://github.com/sanh2o/open-calc-law-governance) | [Pages](https://sanh2o.github.io/open-calc-law-governance/) | Global, India, Canada | 20 interactive open-data calculation studies covering statute inflation, tax float, tribunal backlogs, stamp duties, electoral formulas, copyright terms, and land fragmentation. |
 | [`open-calc-finance-ops`](https://github.com/sanh2o/open-calc-finance-ops) | [Pages](https://sanh2o.github.io/open-calc-finance-ops/) | Global, India, Canada | 16 interactive open-data calculation studies covering payment rails, remittances, inflation half-life, shrinkflation, bond duration, mortgages, pensions, and sovereign debt math. |
 
-### 4. Health, Medicine & Clinical AI (11 repos)
+### 4. Health, Medicine & Clinical AI (13 repos)
 *Topics: [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine)*
 
 | Repository | Live | Scope | Summary |
@@ -144,7 +147,9 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`opendrug-supply-radar`](https://github.com/sanh2o/opendrug-supply-radar) | [Pages](https://sanh2o.github.io/opendrug-supply-radar/) | Global | Official shortage, recall, and quality-alert records (FDA, EMA, CDSCO, MHRA, MHLW) matched to 50 WHO essential medicines. |
 | [`hospital-sim`](https://github.com/sanh2o/hospital-sim) | [Pages](https://sanh2o.github.io/hospital-sim/) | India, Canada | Real-time browser hospital operations simulator across 5 archetypes, Role-Play Studio, and 160-case Doctor's Ladder. |
 | [`canada-healthcare-access`](https://github.com/sanh2o/canada-healthcare-access) | [Pages](https://sanh2o.github.io/canada-healthcare-access/) | Canada | Audited 2024 Statistics Canada adult specialist-wait survey explorer and pan-Canada healthcare access observatory. |
-| [`medicine-atlas`](https://github.com/sanh2o/medicine-atlas) | Repo | India, Global | Medicines observatory spanning 20 sub-dashboards (Drug Atlas, clinical trials vs. DALY burden, quality, shortages, pharma R&D). |
+| [`medicine-atlas`](https://github.com/sanh2o/medicine-atlas) | [Pages](https://sanh2o.github.io/medicine-atlas/) | India, Global | Medicines observatory spanning 20 sub-dashboards (Drug Atlas, clinical trials vs. DALY burden, quality, shortages, pharma R&D). |
+| [`placebo-atlas`](https://github.com/sanh2o/placebo-atlas) | [Pages](https://sanh2o.github.io/placebo-atlas/) | Global | 62 conditions: homeopathy textbooks, dilution physics, placebo research and trials side by side. |
+| [`ayurveda-atlas`](https://github.com/sanh2o/ayurveda-atlas) | [Pages](https://sanh2o.github.io/ayurveda-atlas/) | India | What the evidence says about Ayurveda remedies, condition by condition. |
 | [`medscope-workbench`](https://github.com/sanh2o/medscope-workbench) | Repo | Global | Side-by-side open-weight medical AI evaluation workbench (CXR, derm, clinical text) with consensus and RadEval scoring. |
 | [`generic-drug-cost-floor`](https://github.com/sanh2o/generic-drug-cost-floor) | [Pages](https://sanh2o.github.io/generic-drug-cost-floor/) | Global, India, Canada, USA | Twenty-five WHO essential medicines decomposed from active-ingredient kg price and Schedule-M tableting cost to public Jan Aushadhi, Canadian, NHS Drug Tariff, and US NADAC benchmarks. |
 | [`hospital-er-bed-queue-physics`](https://github.com/sanh2o/hospital-er-bed-queue-physics) | [Pages](https://sanh2o.github.io/hospital-er-bed-queue-physics/) | Canada, Global | 1,969 Canadian ODHF facilities and specialist wait benchmarks paired with an Erlang-C and Kingman G/G/c bed-occupancy simulator showing ALC bed-blocking, flu surges, and ER boarding cliffs. |
@@ -153,17 +158,19 @@ The portfolio tests recurring physical, institutional, and operational mechanics
 | [`canada-age-healthcare-spending-wave`](https://github.com/sanh2o/canada-age-healthcare-spending-wave) | [Pages](https://sanh2o.github.io/canada-age-healthcare-spending-wave/) | Canada | Public-report relative age-spending multipliers across eight Canadian provinces: projects how demographic aging alone lifts healthcare budgets (2024–2045) against medical inflation, healthy aging, and worker inflows. |
 | [`open-calc-health-medicine`](https://github.com/sanh2o/open-calc-health-medicine) | [Pages](https://sanh2o.github.io/open-calc-health-medicine/) | Global, India, Canada | 20 interactive open-data calculation studies covering blood banks, hospital queues, cataract workflows, drug pricing, diagnostics, noise dose, and textbook epidemiology. |
 
-### 5. Industry, Automation, Languages & Portfolio Hub (26 repos)
+### 5. Industry, Automation, Languages & Portfolio Hub (28 repos)
 *Topics: [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) · [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta)*
 
 | Repository | Live | Scope | Summary |
 |---|---|---|---|
 | [`northline`](https://github.com/sanh2o/northline) | [Pages](https://sanh2o.github.io/northline/) | Canada | 3D warehouse operations simulator (checkout staffing, inventory, labour costs) plus 5 Operations Studio industry models. |
 | [`manufacturing-atlas`](https://github.com/sanh2o/manufacturing-atlas) | [Pages](https://sanh2o.github.io/manufacturing-atlas/) | India, Global | How things are made end-to-end: raw materials, IP value ladders, cars, petrochemicals, steel (CBAM), and medicines. |
-| [`facility-atlas`](https://github.com/sanh2o/facility-atlas) | Repo | Global | Modular building-operations simulator comparing humans-only, hybrid, and robot-only workflows with marked uncertainty. |
-| [`farm-to-table-atlas`](https://github.com/sanh2o/farm-to-table-atlas) | Repo | Global | Farm-to-table supply-chain observatory and game tracing dishes and crops across an 8-stage food spine. |
-| [`robot-atlas`](https://github.com/sanh2o/robot-atlas) | Repo | Global | Physical automation & robotics capability observatory decomposing real-world workflows into atomic physics primitives. |
-| [`bharata-bhasha-atlas`](https://github.com/sanh2o/bharata-bhasha-atlas) | Repo | India | Indian-languages observatory exploring phonology, scripts, loanwords, dialects, grammar, and etymology. |
+| [`facility-atlas`](https://github.com/sanh2o/facility-atlas) | [Pages](https://sanh2o.github.io/facility-atlas/) | Global | Modular building-operations simulator comparing humans-only, hybrid, and robot-only workflows with marked uncertainty. |
+| [`farm-to-table-atlas`](https://github.com/sanh2o/farm-to-table-atlas) | [Pages](https://sanh2o.github.io/farm-to-table-atlas/) | Global | Farm-to-table supply-chain observatory and game tracing dishes and crops across an 8-stage food spine. |
+| [`robot-atlas`](https://github.com/sanh2o/robot-atlas) | [Pages](https://sanh2o.github.io/robot-atlas/) | Global | Physical automation & robotics capability observatory decomposing real-world workflows into atomic physics primitives. |
+| [`bharata-bhasha-atlas`](https://github.com/sanh2o/bharata-bhasha-atlas) | [Pages](https://sanh2o.github.io/bharata-bhasha-atlas/) | India | Indian-languages observatory exploring phonology, scripts, loanwords, dialects, grammar, and etymology. |
+| [`indian-cinema-observatory`](https://github.com/sanh2o/indian-cinema-observatory) | [Pages](https://sanh2o.github.io/indian-cinema-observatory/) | India | A century of Indian films by language, director and composer, from Wikidata. |
+| [`apron-sim`](https://github.com/sanh2o/apron-sim) | [Pages](https://sanh2o.github.io/apron-sim/) | Canada | Airport apron operations simulator: ground crews, gates and delays. |
 | [`UpstreamBridge`](https://github.com/sanh2o/UpstreamBridge) | Repo | Global | Quality-gated workflow and validation CLIs for contributing clean open datasets to vetted upstream open-source catalogs. |
 | [`sanh2o.github.io`](https://github.com/sanh2o/sanh2o.github.io) | [Pages](https://sanh2o.github.io/) | Global | Public portfolio catalog, category index, and unified sitemap linking all live GitHub Pages applications. |
 | [`humanoid-vs-specialized-roi`](https://github.com/sanh2o/humanoid-vs-specialized-roi) | [Pages](https://sanh2o.github.io/humanoid-vs-specialized-roi/) | Global, India, Canada, USA | Six real facility tasks across Indian, Canadian, and US wage bands: speed penalty, 1-in-N human rescue rate, multi-shift utilization, and specialized conveyor vs. general humanoid payback. |
