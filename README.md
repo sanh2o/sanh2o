@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **300 classified repositories** · **547 bundled hub studies** · **297 live GitHub Pages apps**
+> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **302 classified repositories** · **547 bundled hub studies** · **299 live GitHub Pages apps**
 
 ---
 
@@ -16,7 +16,7 @@ Repositories on this profile are organized with native GitHub topics (`tier-0` �
 |---|---|---|---|
 | **Tier 0** | Original research & frontier benchmarks *(reserved — 1 step ahead of GlobalFloodBench)* | [`topic:tier-0`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-0) | — |
 | **Tier 1** | **15** flagship systems, atlases & empirical audits (standalone) | [`topic:tier-1`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1) | [`/tier/1/`](https://sanh2o.github.io/tier/1/) |
-| **Tier 2** | **38** simulators, benchmarks & domain observatories (standalone) | [`topic:tier-2`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-2) | [`/tier/2/`](https://sanh2o.github.io/tier/2/) |
+| **Tier 2** | **39** simulators, benchmarks & domain observatories (standalone) | [`topic:tier-2`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-2) | [`/tier/2/`](https://sanh2o.github.io/tier/2/) |
 | **Tier 3** | **10** themed hubs (**547** studies) + **234** standalone studies & tools | [`topic:open-calc-hub`](https://github.com/sanh2o?tab=repositories&q=topic%3Aopen-calc-hub) · [`topic:tier-3`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-3) | [`/tier/3/`](https://sanh2o.github.io/tier/3/) |
 
 ---
@@ -27,6 +27,7 @@ Reserved for serious, original frontier research and formal benchmarks (**one st
 
 | Repository | Live | Domain | Scope | Summary |
 |---|---|---|---|---|
+| [`fare-wedge-play`](https://github.com/sanh2o/fare-wedge-play) | [Live](https://sanh2o.github.io/fare-wedge-play/) | Mobility, Transit & Logistics | US, Global | Tier 0 empirical audit of 292.5M NYC TLC Uber/Lyft trips (2019-2026), exact 3-way fare bridge, Jan-2025 CBD fee, rain-shock pass-through, 3-solver 263-zone spatial self-play (prereg-v1, H1-H3 falsified), and exploratory 60s-batch Pareto frontier (YMMV). |
 | [`pillar-two-play`](https://github.com/sanh2o/pillar-two-play) | [Live](https://sanh2o.github.io/pillar-two-play/) | Civic Systems, Housing, Tax & Economy | Global | Tier 0: exact Decimal + Numba OECD Pillar Two (GloBE) engine, Z3 cliff catalog (C1-C8), 250k-MNE 55-country Stackelberg-Nash self-play (H1 & H2 falsified vs prereg-v1), and 6-mechanism Pareto frontier (H3 supported). |
 | [`signal-cap-play`](https://github.com/sanh2o/signal-cap-play) | [Live](https://sanh2o.github.io/signal-cap-play/) | Civic Systems, Housing, Tax & Economy | US, Global | Tier 0: two-sided matching congestion, SEC 10-K subsidy withdrawal (MTCH 2-CIK stitch 0.000000% diff), 3-solver equilibria (H1-H3 falsified vs prereg-v1), exploratory k* Pareto frontier (Hiring k=15, Partner k=20+SLA), and 68.4% SpeedDating YMMV latent variance. |
 
@@ -56,7 +57,7 @@ Multi-dataset flagship observatories, forensic screens, and urban/infrastructure
 
 ---
 
-## Tier 2 — Simulators, Benchmarks & Domain Observatories (38)
+## Tier 2 — Simulators, Benchmarks & Domain Observatories (39)
 
 Domain-scale simulators, multi-jurisdiction benchmarks, and regional atlases · [Filter on GitHub](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-2) · [Matrix View](https://sanh2o.github.io/tier/2/)
 
@@ -73,6 +74,7 @@ Domain-scale simulators, multi-jurisdiction benchmarks, and regional atlases · 
 | [`hilberts-kitchen`](https://github.com/sanh2o/hilberts-kitchen) | [Live](https://sanh2o.github.io/hilberts-kitchen/) | Languages, Tooling | Global | An endless 3D tiled wall of 354 foods and 63 techniques yielding 16.8 nonillion 5-pick dishes, each rebuilt from a single room number. |
 | [`hilberts-wardrobe`](https://github.com/sanh2o/hilberts-wardrobe) | [Live](https://sanh2o.github.io/hilberts-wardrobe/) | Languages, Tooling | Global | An endless 3D cloakroom of 189 garments and 48 colours yielding 11.7 octillion 5-piece outfits, each rebuilt from a single ticket number. |
 | [`knowledge-atlas`](https://github.com/sanh2o/knowledge-atlas) | [Live](https://sanh2o.github.io/knowledge-atlas/) | Languages, Tooling | India, Global | Unbroken evolutionary knowledge graph (Pre-School S0 to Frontier S9) comparing 13 Indian curricula vs 7 global benchmarks, 5Q mastery gates, and 12 languages. |
+| [`test-cricket-atlas`](https://github.com/sanh2o/test-cricket-atlas) | [Live](https://sanh2o.github.io/test-cricket-atlas/) | Languages, Tooling | India, Global | Interactive Longhand Test Cricket Atlas: 25 iconic Test series (2001-2025) with factual keen-eye motifs, 3 WTC Finals (2021/2023/2025), both Tied Tests (1960 & 1986), and 5 classic standalone Tests with interactive Test Cards and verified Cricsheet recount provenance. |
 | [`canada-grid-sim`](https://github.com/sanh2o/canada-grid-sim) | [Live](https://sanh2o.github.io/canada-grid-sim/) | Electric Grids & Energy | Canada | Pan-Canada electric grid observatory across all 13 provinces & territories with 71-bus linearized DC power flow and stress tests. |
 | [`grid-atlas`](https://github.com/sanh2o/grid-atlas) | [Live](https://sanh2o.github.io/grid-atlas/) | Electric Grids & Energy | Japan | Satellite-to-socket East Japan 50 Hz island grid observatory (500 kV HVDC to 3 kW cooktop, market curtailment, swing-equation blackout & black-start labs). |
 | [`ayurveda-atlas`](https://github.com/sanh2o/ayurveda-atlas) | [Live](https://sanh2o.github.io/ayurveda-atlas/) | Health, Medicine | India | A source-cited atlas of 76 conditions in Ayurveda: classical sources, pharmacology and safety, and what trials found, kept in separate tiers. |
@@ -128,14 +130,14 @@ All new Tier 3 single-question open-data calculations bundle into these 10 theme
 
 | Domain | Topic Filter | Repos | Tier 1 Subset |
 |---|---|---:|---|
-| **Mobility, Transit & Logistics** | [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) | 51 | [`tier-1 + cat-mobility-transit` (4)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-mobility-transit) |
+| **Mobility, Transit & Logistics** | [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) | 52 | [`tier-1 + cat-mobility-transit` (4)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-mobility-transit) |
 | **Electric Grids & Energy** | [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids) | 35 | — |
 | **Manufacturing, Food & Automation** | [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) | 32 | [`tier-1 + cat-industry-automation` (3)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-industry-automation) |
 | **Health, Medicine & Medical AI** | [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine) | 35 | — |
 | **Hydrology, Climate & Geospatial** | [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) | 43 | [`tier-1 + cat-hydrology-geo` (1)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-hydrology-geo) |
 | **Heritage, Astronomy & Lore Audits (ANS)** | [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits) | 21 | — |
 | **Civic Systems, Housing, Tax & Economy** | [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy) | 51 | [`tier-1 + cat-civic-economy` (5)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-civic-economy) |
-| **Languages, Tooling & Portfolio Hub** | [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta) | 32 | [`tier-1 + cat-culture-meta` (2)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-culture-meta) |
+| **Languages, Tooling & Portfolio Hub** | [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta) | 33 | [`tier-1 + cat-culture-meta` (2)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-culture-meta) |
 
 ---
 
