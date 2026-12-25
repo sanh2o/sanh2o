@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **305 classified repositories** · **747 bundled hub studies** · **302 live GitHub Pages apps**
+> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **306 classified repositories** · **747 bundled hub studies** · **303 live GitHub Pages apps**
 
 ---
 
@@ -15,7 +15,7 @@ Repositories on this profile are organized with native GitHub topics (`tier-0` �
 | Tier | What Lives Here | GitHub Filter | Web Index |
 |---|---|---|---|
 | **Tier 0** | Original research & frontier benchmarks *(reserved — 1 step ahead of GlobalFloodBench)* | [`topic:tier-0`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-0) | — |
-| **Tier 1** | **15** flagship systems, atlases & empirical audits (standalone) | [`topic:tier-1`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1) | [`/tier/1/`](https://sanh2o.github.io/tier/1/) |
+| **Tier 1** | **16** flagship systems, atlases & empirical audits (standalone) | [`topic:tier-1`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1) | [`/tier/1/`](https://sanh2o.github.io/tier/1/) |
 | **Tier 2** | **42** simulators, benchmarks & domain observatories (standalone) | [`topic:tier-2`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-2) | [`/tier/2/`](https://sanh2o.github.io/tier/2/) |
 | **Tier 3** | **10** themed hubs (**747** studies) + **234** standalone studies & tools | [`topic:open-calc-hub`](https://github.com/sanh2o?tab=repositories&q=topic%3Aopen-calc-hub) · [`topic:tier-3`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-3) | [`/tier/3/`](https://sanh2o.github.io/tier/3/) |
 
@@ -33,7 +33,7 @@ Reserved for serious, original frontier research and formal benchmarks (**one st
 
 ---
 
-## Tier 1 — Flagship Systems, Atlases & Empirical Audits (15)
+## Tier 1 — Flagship Systems, Atlases & Empirical Audits (16)
 
 Multi-dataset flagship observatories, forensic screens, and urban/infrastructure systems · [Filter on GitHub](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1) · [Matrix View](https://sanh2o.github.io/tier/1/)
 
@@ -50,6 +50,7 @@ Multi-dataset flagship observatories, forensic screens, and urban/infrastructure
 | [`margagrid`](https://github.com/sanh2o/margagrid) | [Live](https://sanh2o.github.io/margagrid/) | Mobility, Transit | Global, US, Canada, India | MargaGrid \| Continental open geospatial road spine, empirical mobility/crash/actuarial reality ledger, and WIP-capped deterministic lenses (UrbanAVSim v2 & Actuarial Gap Lab). |
 | [`mumbai-atlas`](https://github.com/sanh2o/mumbai-atlas) | [Live](https://sanh2o.github.io/mumbai-atlas/) | Mobility, Transit | India | Mumbai to Alibag under the harbour: interactive rail-tunnel, ridership, jobs ratio, cost, and land-use study. |
 | [`nagara-atlas`](https://github.com/sanh2o/nagara-atlas) | [Live](https://sanh2o.github.io/nagara-atlas/) | Mobility, Transit | Global, India | Nine cities at one 48 km scale: eight real metros compared alongside a tested car-free design for 10 million people in a hot, humid desert. |
+| [`paper-atlas`](https://github.com/sanh2o/paper-atlas) | [Live](https://sanh2o.github.io/paper-atlas/) | Languages, Tooling | Global | PaperAtlas: sanitized public sanh2o synthesis monograph (12 pp., 106 refs), 29 public manuscripts with embedded PDFs, 6-axis publish-worthiness audit, 590 deduplicated citations with symmetric backlinks, and D3 v7 force-directed network. |
 | [`power-law-atlas`](https://github.com/sanh2o/power-law-atlas) | [Live](https://sanh2o.github.io/power-law-atlas/) | Languages, Tooling | Global | Tier 1 Power Law Bibliography & Atlas: 68 empirical tail distributions (186 fits) across global, Africa, South America, and SE Asia datasets plus 225 API-verified references. |
 | [`setu`](https://github.com/sanh2o/setu) | [Live](https://sanh2o.github.io/setu/) | Civic Systems, Housing, Tax | India | Open, deterministic bridge between India's Income-tax Act, 1961 and Income-tax Act, 2025 — word-level concordance, chapter redlines, and zero-upload statutory clock explorer |
 | [`terabharatframe`](https://github.com/sanh2o/terabharatframe) | [Live](https://sanh2o.github.io/terabharatframe/) | Civic Systems, Housing, Tax | India | Who governs what in India: 21 areas of government tied to constitutional entries and ministries, with the route of an income-tax appeal. |
@@ -140,7 +141,7 @@ All new Tier 3 single-question open-data calculations bundle into these 10 theme
 | **Hydrology, Climate & Geospatial** | [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) | 44 | [`tier-1 + cat-hydrology-geo` (1)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-hydrology-geo) |
 | **Heritage, Astronomy & Lore Audits (ANS)** | [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits) | 21 | — |
 | **Civic Systems, Housing, Tax & Economy** | [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy) | 51 | [`tier-1 + cat-civic-economy` (5)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-civic-economy) |
-| **Languages, Tooling & Portfolio Hub** | [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta) | 34 | [`tier-1 + cat-culture-meta` (2)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-culture-meta) |
+| **Languages, Tooling & Portfolio Hub** | [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta) | 35 | [`tier-1 + cat-culture-meta` (3)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-culture-meta) |
 
 ---
 
