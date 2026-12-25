@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **302 classified repositories** · **547 bundled hub studies** · **299 live GitHub Pages apps**
+> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **305 classified repositories** · **547 bundled hub studies** · **302 live GitHub Pages apps**
 
 ---
 
@@ -16,7 +16,7 @@ Repositories on this profile are organized with native GitHub topics (`tier-0` �
 |---|---|---|---|
 | **Tier 0** | Original research & frontier benchmarks *(reserved — 1 step ahead of GlobalFloodBench)* | [`topic:tier-0`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-0) | — |
 | **Tier 1** | **15** flagship systems, atlases & empirical audits (standalone) | [`topic:tier-1`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1) | [`/tier/1/`](https://sanh2o.github.io/tier/1/) |
-| **Tier 2** | **39** simulators, benchmarks & domain observatories (standalone) | [`topic:tier-2`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-2) | [`/tier/2/`](https://sanh2o.github.io/tier/2/) |
+| **Tier 2** | **42** simulators, benchmarks & domain observatories (standalone) | [`topic:tier-2`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-2) | [`/tier/2/`](https://sanh2o.github.io/tier/2/) |
 | **Tier 3** | **10** themed hubs (**547** studies) + **234** standalone studies & tools | [`topic:open-calc-hub`](https://github.com/sanh2o?tab=repositories&q=topic%3Aopen-calc-hub) · [`topic:tier-3`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-3) | [`/tier/3/`](https://sanh2o.github.io/tier/3/) |
 
 ---
@@ -57,7 +57,7 @@ Multi-dataset flagship observatories, forensic screens, and urban/infrastructure
 
 ---
 
-## Tier 2 — Simulators, Benchmarks & Domain Observatories (39)
+## Tier 2 — Simulators, Benchmarks & Domain Observatories (42)
 
 Domain-scale simulators, multi-jurisdiction benchmarks, and regional atlases · [Filter on GitHub](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-2) · [Matrix View](https://sanh2o.github.io/tier/2/)
 
@@ -74,6 +74,7 @@ Domain-scale simulators, multi-jurisdiction benchmarks, and regional atlases · 
 | [`hilberts-kitchen`](https://github.com/sanh2o/hilberts-kitchen) | [Live](https://sanh2o.github.io/hilberts-kitchen/) | Languages, Tooling | Global | An endless 3D tiled wall of 354 foods and 63 techniques yielding 16.8 nonillion 5-pick dishes, each rebuilt from a single room number. |
 | [`hilberts-wardrobe`](https://github.com/sanh2o/hilberts-wardrobe) | [Live](https://sanh2o.github.io/hilberts-wardrobe/) | Languages, Tooling | Global | An endless 3D cloakroom of 189 garments and 48 colours yielding 11.7 octillion 5-piece outfits, each rebuilt from a single ticket number. |
 | [`knowledge-atlas`](https://github.com/sanh2o/knowledge-atlas) | [Live](https://sanh2o.github.io/knowledge-atlas/) | Languages, Tooling | India, Global | Unbroken evolutionary knowledge graph (Pre-School S0 to Frontier S9) comparing 13 Indian curricula vs 7 global benchmarks, 5Q mastery gates, and 12 languages. |
+| [`rickshaw-raja`](https://github.com/sanh2o/rickshaw-raja) | [Live](https://sanh2o.github.io/rickshaw-raja/) | Languages, Tooling | India | Drive an auto-rickshaw through one working day in a small Indian town: eight passengers, haggling, a horn that matters and cows that do not care. A 3D browser game in one file. |
 | [`test-cricket-atlas`](https://github.com/sanh2o/test-cricket-atlas) | [Live](https://sanh2o.github.io/test-cricket-atlas/) | Languages, Tooling | India, Global | Interactive Longhand Test Cricket Atlas: 25 iconic Test series (2001-2025) with factual keen-eye motifs, 3 WTC Finals (2021/2023/2025), both Tied Tests (1960 & 1986), and 5 classic standalone Tests with interactive Test Cards and verified Cricsheet recount provenance. |
 | [`canada-grid-sim`](https://github.com/sanh2o/canada-grid-sim) | [Live](https://sanh2o.github.io/canada-grid-sim/) | Electric Grids & Energy | Canada | Pan-Canada electric grid observatory across all 13 provinces & territories with 71-bus linearized DC power flow and stress tests. |
 | [`grid-atlas`](https://github.com/sanh2o/grid-atlas) | [Live](https://sanh2o.github.io/grid-atlas/) | Electric Grids & Energy | Japan | Satellite-to-socket East Japan 50 Hz island grid observatory (500 kV HVDC to 3 kW cooktop, market curtailment, swing-equation blackout & black-start labs). |
@@ -85,6 +86,7 @@ Domain-scale simulators, multi-jurisdiction benchmarks, and regional atlases · 
 | [`opendrug-supply-radar`](https://github.com/sanh2o/opendrug-supply-radar) | [Live](https://sanh2o.github.io/opendrug-supply-radar/) | Health, Medicine | Global | Official medicine shortage, recall and quality-alert records (FDA, EMA, CDSCO) matched exactly to 50 WHO essential medicines. Research and education only. |
 | [`placebo-atlas`](https://github.com/sanh2o/placebo-atlas) | [Live](https://sanh2o.github.io/placebo-atlas/) | Health, Medicine | Global | A source-cited atlas of 62 conditions: what homeopathy textbooks prescribe, what dilution leaves in the bottle, what placebo research explains, and what trials found. |
 | [`trialwatch`](https://github.com/sanh2o/trialwatch) | [Live](https://sanh2o.github.io/trialwatch/) | Health, Medicine | Global, US | Aggregate clinical-trial reporting lag, survival curves, disease coverage & early terminations from official NIH/NLM ClinicalTrials.gov v2. |
+| [`ward-runner`](https://github.com/sanh2o/ward-runner) | [Live](https://sanh2o.github.io/ward-runner/) | Health, Medicine | Global | A retro browser game about one nurse on six hospital floors: answer the call bells with the right item, keep your hands clean, hand over and take the lift up. One file, works on phones. |
 | [`drought-interp-lab`](https://github.com/sanh2o/drought-interp-lab) | [Live](https://sanh2o.github.io/drought-interp-lab/) | Hydrology, Climate | US | 2012 TAMU Thesis Revisited: 13-method spatial drought interpolation benchmark across 7 indices, 3 CONUS networks (USHCN, NWS COOP, USCRN), conformal intervals, and Mineral Editorial observatory. |
 | [`global-flood-bench`](https://github.com/sanh2o/global-flood-bench) | [Live](https://sanh2o.github.io/global-flood-bench/) | Hydrology, Climate | Global, India, US, Canada | Compare five historical floods, inspect model failures and test a watershed with local data, OpenStreetMap and transparent evidence ratings. |
 | [`hydrogis-solve`](https://github.com/sanh2o/hydrogis-solve) | — | Hydrology, Climate | Global | Open problems, cross-field rediscovery atlas, certified benchmarks, and Left to Solve proposal packets in hydrology and GIS. |
@@ -92,6 +94,7 @@ Domain-scale simulators, multi-jurisdiction benchmarks, and regional atlases · 
 | [`india-monsoon-water`](https://github.com/sanh2o/india-monsoon-water) | [Live](https://sanh2o.github.io/india-monsoon-water/) | Hydrology, Climate | India | 125-year (1901-2025) IMD rainfall atlas across 641 districts with interactive rainwater harvesting & managed aquifer recharge simulator. |
 | [`india-water-sim`](https://github.com/sanh2o/india-water-sim) | [Live](https://sanh2o.github.io/india-water-sim/) | Hydrology, Climate | India | Hybrid All-India daily hydrology simulator: 511 sub-basins (CAMELS-IND + Copernicus DEM), calibrated HBV-light water balance & rule-curve reservoirs running in the browser. |
 | [`retro-engineering`](https://github.com/sanh2o/retro-engineering) | [Live](https://sanh2o.github.io/retro-engineering/) | Hydrology, Climate | India | Historical engineering studies of Indian infrastructure. Khadakwasla gate storage, archival accounts, reproducible tests and an interactive field guide. |
+| [`ten-thousand-monsoons`](https://github.com/sanh2o/ten-thousand-monsoons) | [Live](https://sanh2o.github.io/ten-thousand-monsoons/) | Hydrology, Climate | Global | A small 3D island lives through 10,000 monsoons in about seven minutes. Rain carves the rivers, towns rise along them and vanish, and a chronicle writes it down. Stream-power erosion and D8 river routing in one page. |
 | [`facility-atlas`](https://github.com/sanh2o/facility-atlas) | [Live](https://sanh2o.github.io/facility-atlas/) | Manufacturing, Food | Global | Modular facility operations simulator comparing humans-only, hybrid, and robot-only building workflows. |
 | [`farm-to-table-atlas`](https://github.com/sanh2o/farm-to-table-atlas) | [Live](https://sanh2o.github.io/farm-to-table-atlas/) | Manufacturing, Food | Global | Farm-to-table supply-chain observatory and game across an 8-stage food spine. |
 | [`manufacturing-atlas`](https://github.com/sanh2o/manufacturing-atlas) | [Live](https://sanh2o.github.io/manufacturing-atlas/) | Manufacturing, Food | India, Global | Atlas of how things are made, where their raw materials come from and what India can climb into, with four industries end to end: cars, petrochemicals, steel and medicines. |
@@ -133,11 +136,11 @@ All new Tier 3 single-question open-data calculations bundle into these 10 theme
 | **Mobility, Transit & Logistics** | [`cat-mobility-transit`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-mobility-transit) | 52 | [`tier-1 + cat-mobility-transit` (4)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-mobility-transit) |
 | **Electric Grids & Energy** | [`cat-energy-grids`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-energy-grids) | 35 | — |
 | **Manufacturing, Food & Automation** | [`cat-industry-automation`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-industry-automation) | 32 | [`tier-1 + cat-industry-automation` (3)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-industry-automation) |
-| **Health, Medicine & Medical AI** | [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine) | 35 | — |
-| **Hydrology, Climate & Geospatial** | [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) | 43 | [`tier-1 + cat-hydrology-geo` (1)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-hydrology-geo) |
+| **Health, Medicine & Medical AI** | [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine) | 36 | — |
+| **Hydrology, Climate & Geospatial** | [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) | 44 | [`tier-1 + cat-hydrology-geo` (1)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-hydrology-geo) |
 | **Heritage, Astronomy & Lore Audits (ANS)** | [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits) | 21 | — |
 | **Civic Systems, Housing, Tax & Economy** | [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy) | 51 | [`tier-1 + cat-civic-economy` (5)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-civic-economy) |
-| **Languages, Tooling & Portfolio Hub** | [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta) | 33 | [`tier-1 + cat-culture-meta` (2)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-culture-meta) |
+| **Languages, Tooling & Portfolio Hub** | [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta) | 34 | [`tier-1 + cat-culture-meta` (2)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-culture-meta) |
 
 ---
 
