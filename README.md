@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **299 classified repositories** · **547 bundled hub studies** · **296 live GitHub Pages apps**
+> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **300 classified repositories** · **547 bundled hub studies** · **297 live GitHub Pages apps**
 
 ---
 
@@ -28,6 +28,7 @@ Reserved for serious, original frontier research and formal benchmarks (**one st
 | Repository | Live | Domain | Scope | Summary |
 |---|---|---|---|---|
 | [`pillar-two-play`](https://github.com/sanh2o/pillar-two-play) | [Live](https://sanh2o.github.io/pillar-two-play/) | Civic Systems, Housing, Tax & Economy | Global | Tier 0: exact Decimal + Numba OECD Pillar Two (GloBE) engine, Z3 cliff catalog (C1-C8), 250k-MNE 55-country Stackelberg-Nash self-play (H1 & H2 falsified vs prereg-v1), and 6-mechanism Pareto frontier (H3 supported). |
+| [`signal-cap-play`](https://github.com/sanh2o/signal-cap-play) | [Live](https://sanh2o.github.io/signal-cap-play/) | Civic Systems, Housing, Tax & Economy | US, Global | Tier 0: two-sided matching congestion, SEC 10-K subsidy withdrawal (MTCH 2-CIK stitch 0.000000% diff), 3-solver equilibria (H1-H3 falsified vs prereg-v1), exploratory k* Pareto frontier (Hiring k=15, Partner k=20+SLA), and 68.4% SpeedDating YMMV latent variance. |
 
 ---
 
@@ -133,7 +134,7 @@ All new Tier 3 single-question open-data calculations bundle into these 10 theme
 | **Health, Medicine & Medical AI** | [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine) | 35 | — |
 | **Hydrology, Climate & Geospatial** | [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) | 43 | [`tier-1 + cat-hydrology-geo` (1)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-hydrology-geo) |
 | **Heritage, Astronomy & Lore Audits (ANS)** | [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits) | 21 | — |
-| **Civic Systems, Housing, Tax & Economy** | [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy) | 50 | [`tier-1 + cat-civic-economy` (5)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-civic-economy) |
+| **Civic Systems, Housing, Tax & Economy** | [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy) | 51 | [`tier-1 + cat-civic-economy` (5)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-civic-economy) |
 | **Languages, Tooling & Portfolio Hub** | [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta) | 32 | [`tier-1 + cat-culture-meta` (2)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-culture-meta) |
 
 ---
