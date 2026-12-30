@@ -4,7 +4,7 @@ Independent open-data systems research, browser simulators, and empirical audits
 
 Every live tool runs directly in the browser with **zero paywall and zero login** — backed by reproducible source code, primary public datasets, and explicit uncertainty bounds.
 
-> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **308 classified repositories** · **1447 bundled hub studies** · **305 live GitHub Pages apps**
+> **Interactive portfolio:** [sanh2o.github.io](https://sanh2o.github.io/) · **309 classified repositories** · **1547 bundled hub studies** · **306 live GitHub Pages apps**
 
 ---
 
@@ -15,9 +15,9 @@ Repositories on this profile are organized with native GitHub topics (`tier-0` �
 | Tier | What Lives Here | GitHub Filter | Web Index |
 |---|---|---|---|
 | **Tier 0** | Original research & frontier benchmarks *(reserved — 1 step ahead of GlobalFloodBench)* | [`topic:tier-0`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-0) | — |
-| **Tier 1** | **16** flagship systems, atlases & empirical audits (standalone) | [`topic:tier-1`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1) | [`/tier/1/`](https://sanh2o.github.io/tier/1/) |
+| **Tier 1** | **17** flagship systems, atlases & empirical audits (standalone) | [`topic:tier-1`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1) | [`/tier/1/`](https://sanh2o.github.io/tier/1/) |
 | **Tier 2** | **44** simulators, benchmarks & domain observatories (standalone) | [`topic:tier-2`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-2) | [`/tier/2/`](https://sanh2o.github.io/tier/2/) |
-| **Tier 3** | **10** themed hubs (**1447** studies) + **234** standalone studies & tools | [`topic:open-calc-hub`](https://github.com/sanh2o?tab=repositories&q=topic%3Aopen-calc-hub) · [`topic:tier-3`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-3) | [`/tier/3/`](https://sanh2o.github.io/tier/3/) |
+| **Tier 3** | **10** themed hubs (**1547** studies) + **234** standalone studies & tools | [`topic:open-calc-hub`](https://github.com/sanh2o?tab=repositories&q=topic%3Aopen-calc-hub) · [`topic:tier-3`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-3) | [`/tier/3/`](https://sanh2o.github.io/tier/3/) |
 
 ---
 
@@ -33,7 +33,7 @@ Reserved for serious, original frontier research and formal benchmarks (**one st
 
 ---
 
-## Tier 1 — Flagship Systems, Atlases & Empirical Audits (16)
+## Tier 1 — Flagship Systems, Atlases & Empirical Audits (17)
 
 Multi-dataset flagship observatories, forensic screens, and urban/infrastructure systems · [Filter on GitHub](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1) · [Matrix View](https://sanh2o.github.io/tier/1/)
 
@@ -46,6 +46,7 @@ Multi-dataset flagship observatories, forensic screens, and urban/infrastructure
 | [`indian-cinema-observatory`](https://github.com/sanh2o/indian-cinema-observatory) | [Live](https://sanh2o.github.io/indian-cinema-observatory/) | Languages, Tooling | India | More than a century of Indian films by language, year, director and composer, from Wikidata. |
 | [`itat-case-atlas`](https://github.com/sanh2o/itat-case-atlas) | [Live](https://sanh2o.github.io/itat-case-atlas/) | Civic Systems, Housing, Tax | India | How 7,777 income-tax appeals ended at India's Income Tax Appellate Tribunal, in totals only. |
 | [`kar-kaaran`](https://github.com/sanh2o/kar-kaaran) | [Live](https://sanh2o.github.io/kar-kaaran/) | Civic Systems, Housing, Tax | India | Kar aur Kaaran: sourced network map of India's direct and indirect tax state (43 bodies, 80 links, 89 quoted statutory provisions, deadwood analysis, and draft paper). |
+| [`kartula-slides`](https://github.com/sanh2o/kartula-slides) | [Live](https://sanh2o.github.io/kartula-slides/) | Civic Systems, Housing, Tax | India | Slides: checking India’s official income-tax forms (AY 2026-27) against the Act. Worked examples, real conflicting rulings, our own mistakes. Not tax advice. |
 | [`koyna-atlas`](https://github.com/sanh2o/koyna-atlas) | [Live](https://sanh2o.github.io/koyna-atlas/) | Hydrology, Climate | India | Koyna's used hydropower water for Mumbai: five routes, eight criteria, Pen/Alibag comparison, and desalination at ₹10–20/kL by 2045. |
 | [`margagrid`](https://github.com/sanh2o/margagrid) | [Live](https://sanh2o.github.io/margagrid/) | Mobility, Transit | Global, US, Canada, India | MargaGrid \| Continental open geospatial road spine, empirical mobility/crash/actuarial reality ledger, and WIP-capped deterministic lenses (UrbanAVSim v2 & Actuarial Gap Lab). |
 | [`mumbai-atlas`](https://github.com/sanh2o/mumbai-atlas) | [Live](https://sanh2o.github.io/mumbai-atlas/) | Mobility, Transit | India | Mumbai to Alibag under the harbour: interactive rail-tunnel, ridership, jobs ratio, cost, and land-use study. |
@@ -111,22 +112,22 @@ Domain-scale simulators, multi-jurisdiction benchmarks, and regional atlases · 
 
 ---
 
-## Tier 3 — Themed Open-Calculation Hubs (10 hubs · 1447 studies)
+## Tier 3 — Themed Open-Calculation Hubs (10 hubs · 1547 studies)
 
 All new Tier 3 single-question open-data calculations bundle into these 10 themed hub repositories (scrollable index at `/`, each study at `/<slug>/`) · [Filter Hubs on GitHub](https://github.com/sanh2o?tab=repositories&q=topic%3Aopen-calc-hub) · [Matrix View](https://sanh2o.github.io/tier/3/)
 
 | Hub Repository | Theme | Studies | Live Hub | Summary |
 |---|---|---:|---|---|
-| [`open-calc-energy-grid`](https://github.com/sanh2o/open-calc-energy-grid) | Energy & the grid | **132** | [Live](https://sanh2o.github.io/open-calc-energy-grid/) | 132 interactive open-data calculation studies covering load-shedding, diesel gensets, solar dust, cooling peaks, EVs, transmission losses, heat pumps, and new grid loads. |
-| [`open-calc-finance-ops`](https://github.com/sanh2o/open-calc-finance-ops) | Money, finance & ops | **136** | [Live](https://sanh2o.github.io/open-calc-finance-ops/) | 136 interactive open-data calculation studies covering payment rails, remittances, inflation half-life, shrinkflation, bond duration, mortgages, pensions, and sovereign debt math. |
-| [`open-calc-health-medicine`](https://github.com/sanh2o/open-calc-health-medicine) | Health & medicine | **140** | [Live](https://sanh2o.github.io/open-calc-health-medicine/) | 140 interactive open-data calculation studies covering blood banks, hospital queues, cataract workflows, drug pricing, diagnostics, noise dose, and textbook epidemiology. |
-| [`open-calc-industry-food`](https://github.com/sanh2o/open-calc-industry-food) | Manufacturing & supply chains | **154** | [Live](https://sanh2o.github.io/open-calc-industry-food/) | 154 interactive open-data calculation studies covering pallets, containers, e-waste, LCA, cold chains, fertilizers, factory BOMs, and supply-chain bottlenecks. |
-| [`open-calc-language-culture`](https://github.com/sanh2o/open-calc-language-culture) | Language, education & media | **160** | [Live](https://sanh2o.github.io/open-calc-language-culture/) | 160 interactive open-data calculation studies covering translations, SMS character taxes, cinema loudness, admission selectivity, research integrity, chess Elo, penalties, and DLS curves. |
-| [`open-calc-law-governance`](https://github.com/sanh2o/open-calc-law-governance) | Law, tax & governance | **120** | [Live](https://sanh2o.github.io/open-calc-law-governance/) | 120 interactive open-data calculation studies covering statute inflation, tax float, tribunal backlogs, stamp duties, electoral formulas, copyright terms, and land fragmentation. |
-| [`open-calc-mobility`](https://github.com/sanh2o/open-calc-mobility) | Mobility & cities | **132** | [Live](https://sanh2o.github.io/open-calc-mobility/) | 132 interactive open-data calculation studies covering transit queues, speed breakers, parking, BRT corridors, ferries, canals, and urban mobility across India, Africa, Latin America, Europe, and North America. |
-| [`open-calc-patterns-systems`](https://github.com/sanh2o/open-calc-patterns-systems) | Patterns & digital systems | **180** | [Live](https://sanh2o.github.io/open-calc-patterns-systems/) | 180 interactive open-data calculation studies covering subsea cable latency, funnel plots, Simpson's paradox, Wright's law, Kingman queues, Benford's law, LEO reentry, Zipf cities, and network cascades. |
-| [`open-calc-time-heritage`](https://github.com/sanh2o/open-calc-time-heritage) | Time, calendars & lore | **140** | [Live](https://sanh2o.github.io/open-calc-time-heritage/) | 140 interactive open-data calculation studies covering ancient aqueducts, qanats, terraces, pyramids, calendar drift, star compasses, and folk weather forecasts. |
-| [`open-calc-water-climate`](https://github.com/sanh2o/open-calc-water-climate) | Water, earth & climate | **153** | [Live](https://sanh2o.github.io/open-calc-water-climate/) | 153 interactive open-data calculation studies covering reservoirs, groundwater, subsidence, floods, heat islands, glaciers, rivers, and coastal risks worldwide. |
+| [`open-calc-energy-grid`](https://github.com/sanh2o/open-calc-energy-grid) | Energy & the grid | **142** | [Live](https://sanh2o.github.io/open-calc-energy-grid/) | 142 interactive open-data calculation studies covering load-shedding, diesel gensets, solar dust, cooling peaks, EVs, transmission losses, heat pumps, and new grid loads. |
+| [`open-calc-finance-ops`](https://github.com/sanh2o/open-calc-finance-ops) | Money, finance & ops | **146** | [Live](https://sanh2o.github.io/open-calc-finance-ops/) | 146 interactive open-data calculation studies covering payment rails, remittances, inflation half-life, shrinkflation, bond duration, mortgages, pensions, and sovereign debt math. |
+| [`open-calc-health-medicine`](https://github.com/sanh2o/open-calc-health-medicine) | Health & medicine | **150** | [Live](https://sanh2o.github.io/open-calc-health-medicine/) | 150 interactive open-data calculation studies covering blood banks, hospital queues, cataract workflows, drug pricing, diagnostics, noise dose, and textbook epidemiology. |
+| [`open-calc-industry-food`](https://github.com/sanh2o/open-calc-industry-food) | Manufacturing & supply chains | **164** | [Live](https://sanh2o.github.io/open-calc-industry-food/) | 164 interactive open-data calculation studies covering pallets, containers, e-waste, LCA, cold chains, fertilizers, factory BOMs, and supply-chain bottlenecks. |
+| [`open-calc-language-culture`](https://github.com/sanh2o/open-calc-language-culture) | Language, education & media | **170** | [Live](https://sanh2o.github.io/open-calc-language-culture/) | 170 interactive open-data calculation studies covering translations, SMS character taxes, cinema loudness, admission selectivity, research integrity, chess Elo, penalties, and DLS curves. |
+| [`open-calc-law-governance`](https://github.com/sanh2o/open-calc-law-governance) | Law, tax & governance | **130** | [Live](https://sanh2o.github.io/open-calc-law-governance/) | 130 interactive open-data calculation studies covering statute inflation, tax float, tribunal backlogs, stamp duties, electoral formulas, copyright terms, and land fragmentation. |
+| [`open-calc-mobility`](https://github.com/sanh2o/open-calc-mobility) | Mobility & cities | **142** | [Live](https://sanh2o.github.io/open-calc-mobility/) | 142 interactive open-data calculation studies covering transit queues, speed breakers, parking, BRT corridors, ferries, canals, and urban mobility across India, Africa, Latin America, Europe, and North America. |
+| [`open-calc-patterns-systems`](https://github.com/sanh2o/open-calc-patterns-systems) | Patterns & digital systems | **190** | [Live](https://sanh2o.github.io/open-calc-patterns-systems/) | 190 interactive open-data calculation studies covering subsea cable latency, funnel plots, Simpson's paradox, Wright's law, Kingman queues, Benford's law, LEO reentry, Zipf cities, and network cascades. |
+| [`open-calc-time-heritage`](https://github.com/sanh2o/open-calc-time-heritage) | Time, calendars & lore | **150** | [Live](https://sanh2o.github.io/open-calc-time-heritage/) | 150 interactive open-data calculation studies covering ancient aqueducts, qanats, terraces, pyramids, calendar drift, star compasses, and folk weather forecasts. |
+| [`open-calc-water-climate`](https://github.com/sanh2o/open-calc-water-climate) | Water, earth & climate | **163** | [Live](https://sanh2o.github.io/open-calc-water-climate/) | 163 interactive open-data calculation studies covering reservoirs, groundwater, subsidence, floods, heat islands, glaciers, rivers, and coastal risks worldwide. |
 
 > **Standalone Tier 3 archive (234 repos):** Earlier single-study repositories and focused tools are indexed natively via [`topic:tier-3`](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-3) (combine with any domain topic below, e.g. `topic:tier-3 topic:cat-hydrology-geo`).
 
@@ -142,7 +143,7 @@ All new Tier 3 single-question open-data calculations bundle into these 10 theme
 | **Health, Medicine & Medical AI** | [`cat-health-medicine`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-health-medicine) | 36 | — |
 | **Hydrology, Climate & Geospatial** | [`cat-hydrology-geo`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-hydrology-geo) | 46 | [`tier-1 + cat-hydrology-geo` (1)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-hydrology-geo) |
 | **Heritage, Astronomy & Lore Audits (ANS)** | [`cat-ans-audits`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-ans-audits) | 21 | — |
-| **Civic Systems, Housing, Tax & Economy** | [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy) | 51 | [`tier-1 + cat-civic-economy` (5)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-civic-economy) |
+| **Civic Systems, Housing, Tax & Economy** | [`cat-civic-economy`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-civic-economy) | 52 | [`tier-1 + cat-civic-economy` (6)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-civic-economy) |
 | **Languages, Tooling & Portfolio Hub** | [`cat-culture-meta`](https://github.com/sanh2o?tab=repositories&q=topic%3Acat-culture-meta) | 35 | [`tier-1 + cat-culture-meta` (3)](https://github.com/sanh2o?tab=repositories&q=topic%3Atier-1+topic%3Acat-culture-meta) |
 
 ---
